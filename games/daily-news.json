@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "editions": [
+    {
+      "date": "2026-12-24",
+      "stories": [
+        {
+          "source": "Hong Kong Monetary Authority · 香港金管局",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261223-4/",
+          "published": "2026-12-23",
+          "en": {
+            "title": "Banking Across the Greater Bay Area",
+            "paragraphs": [
+              "On December 23, two digital platforms in the Greater Bay Area became officially connected. Together, they cover all 11 cities in the region, including Hong Kong and Macao.",
+              "The platforms help banks verify information about people and businesses. The Shenzhen-Hong Kong platform has already been used more than 60,000 times. It has also helped banks provide loans worth HK$2.6 billion.",
+              "With the new connection, banks can check information from different cities through a single access point. New services involving credit card and loan applications are expected to begin gradually.",
+              "The goal is to make cross-border banking more convenient for customers. This is another milestone in the region's financial technology development."
+            ],
+            "vocabulary": [
+              [
+                "platform",
+                "n.",
+                "平台",
+                "I use an online shopping platform."
+              ],
+              [
+                "officially",
+                "adv.",
+                "正式地",
+                "The store officially opens today."
+              ],
+              [
+                "connected",
+                "adj.",
+                "已連接的",
+                "The two systems are connected."
+              ],
+              [
+                "region",
+                "n.",
+                "地區",
+                "Many people live in this region."
+              ],
+              [
+                "verify",
+                "v.",
+                "核實、驗證",
+                "Please verify your identity."
+              ],
+              [
+                "loan",
+                "n.",
+                "貸款",
+                "She applied for a housing loan."
+              ],
+              [
+                "access point",
+                "n.",
+                "接入點",
+                "The website offers a single access point."
+              ],
+              [
+                "application",
+                "n.",
+                "申請",
+                "I submitted my job application yesterday."
+              ],
+              [
+                "gradually",
+                "adv.",
+                "逐步地",
+                "My English is gradually improving."
+              ],
+              [
+                "milestone",
+                "n.",
+                "里程碑",
+                "Saving my first HK$100,000 was a milestone."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "How many cities are covered by the platforms?",
+                "options": [
+                  "2",
+                  "9",
+                  "11"
+                ],
+                "answer": 2,
+                "why": "兩個平台互聯後覆蓋11個城市。"
+              },
+              {
+                "q": "Banks can use the platforms to check business information.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0,
+                "why": "文章提到平台可以驗證個人和企業資料。"
+              },
+              {
+                "q": "What does ‘gradually’ mean?",
+                "options": [
+                  "All at once",
+                  "Step by step",
+                  "Never"
+                ],
+                "answer": 1,
+                "why": "gradually 意思係逐步進行。"
+              },
+              {
+                "q": "Which services are expected to begin gradually?",
+                "options": [
+                  "Hotel reservations",
+                  "Credit card and loan applications",
+                  "Train ticket sales"
+                ],
+                "answer": 1,
+                "why": "信用卡同貸款申請等跨平台服務將逐步推出。"
+              }
+            ],
+            "summary": "大灣區兩個跨境數據驗證平台正式互聯，覆蓋11個城市。深港平台已使用超過6萬次，協助促成26億港元貸款。跨平台信用卡及貸款申請服務將逐步推出。"
+          },
+          "zh": {
+            "title": "大灣區銀行服務進一步互聯",
+            "paragraphs": [
+              "12月23日，粵港澳大灣區的兩個跨境數據驗證平台正式互聯，服務範圍覆蓋區內11個城市，包括香港和澳門。",
+              "銀行可以利用平台核實個人和企業的相關資料。深港平台自推出以來，已經使用超過六萬次，並協助銀行提供總額達26億港元的貸款。",
+              "兩個平台互聯後，銀行可以通過同一入口驗證不同城市的資料。信用卡及貸款申請等跨平台服務預計將逐步推出。這項發展有助於為跨境客戶提供更便捷的金融服務。"
+            ],
+            "vocabulary": [
+              [
+                "跨境",
+                "kuà jìng",
+                "跨越地區或國境",
+                "跨境交通越來越方便。"
+              ],
+              [
+                "互聯",
+                "hù lián",
+                "互相連接",
+                "兩個系統已經互聯。"
+              ],
+              [
+                "覆蓋",
+                "fù gài",
+                "包括、涉及某個範圍",
+                "服務覆蓋全市。"
+              ],
+              [
+                "核實",
+                "hé shí",
+                "查證、確認",
+                "請先核實客戶資料。"
+              ],
+              [
+                "企業",
+                "qǐ yè",
+                "公司、商業機構",
+                "這家企業有很多員工。"
+              ],
+              [
+                "貸款",
+                "dài kuǎn",
+                "向銀行借錢",
+                "他正在申請住房貸款。"
+              ],
+              [
+                "入口",
+                "rù kǒu",
+                "進入某處或系統的位置",
+                "請從指定入口進入。"
+              ],
+              [
+                "逐步",
+                "zhú bù",
+                "一步一步地",
+                "我們會逐步改善服務。"
+              ],
+              [
+                "便捷",
+                "biàn jié",
+                "方便快捷",
+                "網上銀行非常便捷。"
+              ],
+              [
+                "有助於",
+                "yǒu zhù yú",
+                "對……有幫助",
+                "閱讀有助於提高語言能力。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "兩個平台互聯後，服務覆蓋多少個城市？",
+                "options": [
+                  "兩個",
+                  "十一個",
+                  "六萬個"
+                ],
+                "answer": 1,
+                "why": "第一段寫明覆蓋區內11個城市。"
+              },
+              {
+                "q": "深港平台已協助提供總額26億港元的貸款。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "第二段提到貸款總額達26億港元。"
+              },
+              {
+                "q": "「逐步」的意思是甚麼？",
+                "options": [
+                  "立即全部完成",
+                  "一步一步地",
+                  "完全停止"
+                ],
+                "answer": 1,
+                "why": "逐步即係一步一步進行。"
+              },
+              {
+                "q": "這項互聯主要有助於甚麼？",
+                "options": [
+                  "讓跨境銀行服務更方便",
+                  "增加火車班次",
+                  "降低所有商品價格"
+                ],
+                "answer": 0,
+                "why": "最後一句提到為跨境客戶提供更便捷金融服務。"
+              }
+            ],
+            "summary": "口語轉書面語：廣東話「撳一個入口就查到唔同城市嘅資料」可以用普通話表達為「通過同一入口便可核實不同城市的資料」。"
+          }
+        },
+        {
+          "source": "The Conference Board · RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882508-20261223.htm",
+          "published": "2026-12-23",
+          "en": {
+            "title": "American Consumers Feel Less Confident",
+            "paragraphs": [
+              "A new survey shows that American consumers became less confident about the economy in December. The Consumer Confidence Index fell from 102.4 in November to 92.2 in December, a decline of 10.2 points.",
+              "Many households are still concerned about the high cost of living. Experts suggest that stock market losses, the possibility of higher interest rates and worries about employment may have contributed to the fall.",
+              "People's expectations for the months ahead also became less positive. This matters because consumer confidence can influence spending decisions. When people are worried about their income or jobs, they may choose to save more and spend less. However, a survey of confidence does not directly measure how much people actually spend."
+            ],
+            "vocabulary": [
+              [
+                "consumer",
+                "n.",
+                "消費者",
+                "Consumers want lower prices."
+              ],
+              [
+                "confidence",
+                "n.",
+                "信心",
+                "She has confidence in her work."
+              ],
+              [
+                "survey",
+                "n.",
+                "調查",
+                "We answered questions in a survey."
+              ],
+              [
+                "decline",
+                "n./v.",
+                "下跌、下降",
+                "The decline in sales worried the shop owner."
+              ],
+              [
+                "household",
+                "n.",
+                "住戶、家庭",
+                "Every household needs electricity."
+              ],
+              [
+                "interest rate",
+                "n.",
+                "利率",
+                "A higher interest rate makes borrowing more expensive."
+              ],
+              [
+                "employment",
+                "n.",
+                "就業",
+                "The city needs more employment opportunities."
+              ],
+              [
+                "contribute to",
+                "phr.",
+                "促成、導致",
+                "High prices can contribute to financial stress."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What was the Consumer Confidence Index in December?",
+                "options": [
+                  "10.2",
+                  "92.2",
+                  "102.4"
+                ],
+                "answer": 1,
+                "why": "12月係92.2。"
+              },
+              {
+                "q": "Consumer confidence increased in December.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "由102.4下跌至92.2。"
+              },
+              {
+                "q": "Why might people choose to spend less?",
+                "options": [
+                  "They are worried about jobs or income.",
+                  "They received free airline tickets.",
+                  "They have no interest in shopping surveys."
+                ],
+                "answer": 0,
+                "why": "文章提到對收入同工作嘅擔憂可能令消費者節省開支。"
+              },
+              {
+                "q": "Does this survey directly measure actual spending?",
+                "options": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 1,
+                "why": "調查量度信心，而唔係實際消費金額。"
+              }
+            ],
+            "summary": "美國12月消費者信心指數跌至92.2，比11月低10.2點。高物價、股市下跌、加息和就業憂慮都可能影響信心。信心調查並非實際消費統計。"
+          },
+          "zh": {
+            "title": "美國消費者信心指數下跌",
+            "paragraphs": [
+              "美國一項最新調查顯示，消費者對經濟的信心在12月有所下降。消費者信心指數由11月的102.4跌至92.2，減少了10.2點。",
+              "不少家庭仍然擔心生活成本偏高。專家認為，股市下跌、利率可能上升，以及對就業前景的憂慮，都可能是信心下降的原因。",
+              "當人們擔心收入或工作不穩定時，可能會減少開支、增加儲蓄。值得注意的是，信心指數反映消費者對經濟的看法，並不代表實際消費金額。"
+            ],
+            "vocabulary": [
+              [
+                "消費者",
+                "xiāo fèi zhě",
+                "購買商品或服務嘅人",
+                "消費者希望買到便宜的商品。"
+              ],
+              [
+                "指數",
+                "zhǐ shù",
+                "用數字表示變化的指標",
+                "今天的股市指數上漲了。"
+              ],
+              [
+                "生活成本",
+                "shēng huó chéng běn",
+                "日常生活所需開支",
+                "這座城市的生活成本很高。"
+              ],
+              [
+                "利率",
+                "lì lǜ",
+                "借貸利息比率",
+                "利率上升了。"
+              ],
+              [
+                "就業",
+                "jiù yè",
+                "有工作、從事職業",
+                "就業情況有所改善。"
+              ],
+              [
+                "前景",
+                "qián jǐng",
+                "未來發展情況",
+                "他對行業前景感到樂觀。"
+              ],
+              [
+                "儲蓄",
+                "chǔ xù",
+                "保存金錢",
+                "我每個月都會增加儲蓄。"
+              ],
+              [
+                "反映",
+                "fǎn yìng",
+                "表現、顯示",
+                "這些數字反映市場變化。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "12月的消費者信心指數是多少？",
+                "options": [
+                  "92.2",
+                  "102.4",
+                  "10.2"
+                ],
+                "answer": 0,
+                "why": "第一段指12月指數跌至92.2。"
+              },
+              {
+                "q": "文章指出信心指數上升了10.2點。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "實際上下降了10.2點。"
+              },
+              {
+                "q": "甚麼情況可能令市民增加儲蓄？",
+                "options": [
+                  "擔心收入或工作不穩定",
+                  "所有商品免費",
+                  "工作收入大幅增加"
+                ],
+                "answer": 0,
+                "why": "第三段指出擔心收入或工作可能令消費者減少開支。"
+              },
+              {
+                "q": "消費者信心指數是否等於實際消費金額？",
+                "options": [
+                  "是",
+                  "不是"
+                ],
+                "answer": 1,
+                "why": "指數反映看法，而非實際消費金額。"
+              }
+            ],
+            "summary": "普通話詞語：廣東話「搵工」「人工」「慳錢」在較正式普通話中常用「找工作」「工資／收入」「節省開支」。"
+          }
+        }
+      ]
+    }
+  ]
+}
