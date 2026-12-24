@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e8f5e9"><title>每日新聞閱讀 · 語言花園</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf7ed;color:#183524;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65;min-height:100vh}body.zh{background:#fff1f5;color:#4f3341;--accent:#b04270;--soft:#ffedf3;--line:#f1cadb}body{--accent:#217549;--soft:#e8f5eb;--line:#c9e6d3}main{width:min(100%,640px);margin:auto;padding:16px 14px 40px}header,article,.toolbar,.result-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 14px;box-shadow:0 4px 18px #00000008}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}h1{font-size:1.55rem;margin:6px 0}h2{font-size:1.2rem;line-height:1.4;margin:8px 0}h3{font-size:1rem;margin:12px 0 6px}p{margin:10px 0}small,.muted{color:#66756a;font-size:.85rem}body.zh .muted,body.zh small{color:#846575}.tabs{display:flex;gap:8px;margin-top:12px}.tabs a{flex:1;text-align:center;border:1px solid var(--line);padding:10px 6px;border-radius:12px;background:#fff;color:var(--accent);text-decoration:none;font-weight:700}.tabs a[aria-current=page]{background:var(--accent);color:white}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}select,button{font:inherit}select{padding:7px 10px;background:white;border:1px solid var(--line);border-radius:10px;max-width:100%;color:inherit}.badge{display:inline-block;background:var(--soft);color:var(--accent);font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:999px} .source{font-size:.83rem} .passage{font-size:1.05rem;line-height:1.8}.passage p{margin:10px 0 14px}details{border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:10px 12px}summary{cursor:pointer;font-weight:700;color:var(--accent);padding:4px 0}.word{padding:10px 0;border-bottom:1px solid var(--line)}.word:last-child{border:none}.word strong{color:var(--accent)}.word .example{font-size:.92rem;margin:4px 0 0}.question{border-top:1px solid var(--line);padding:12px 0}.choice{display:flex;align-items:center;gap:10px;margin:7px 0;padding:10px;border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:44px}.choice:has(input:checked){background:var(--soft)}.choice input{accent-color:var(--accent);width:18px;height:18px;flex-shrink:0}.choice.correct{border-color:#348b56;background:#e9f8ed}.choice.incorrect{border-color:#ce5b6a;background:#fff0f0}.feedback{font-size:.9rem;color:var(--accent);margin:8px 0}.btn{border:0;border-radius:12px;padding:12px 20px;background:var(--accent);color:white;font-weight:700;cursor:pointer;min-height:44px}.btn.secondary{background:var(--soft);color:var(--accent)}.buttons{display:flex;gap:10px;flex-wrap:wrap}.error{color:#ae3041}footer{text-align:center;margin:12px}.back{font-weight:700}.results{font-weight:700;min-height:1.5em}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #efad35;outline-offset:2px}
+</style></head><body><main><header><a class="back" id="back" href="english-garden.html">← 返回花園</a><h1 id="title">📰 每日新聞閱讀</h1><p class="muted" id="intro">每天兩則真實新聞，附生字同閱讀理解。</p><nav class="tabs" aria-label="語言"><a id="en-tab" href="?lang=en">English</a><a id="zh-tab" href="?lang=zh">普通話</a></nav></header>
+<div class="toolbar"><label for="date">新聞日期</label><select id="date" aria-label="新聞日期"><option>載入中…</option></select><span id="status" class="muted" role="status"></span></div><div id="content" aria-live="polite"><p>載入最新新聞中…</p></div><footer><a href="../index.html">返回遊戲樂園</a></footer></main>
+<script>
+(()=>{'use strict';
+const lang=new URLSearchParams(location.search).get('lang')==='zh'?'zh':'en', isZh=lang==='zh';
+const $=id=>document.getElementById(id);
+document.body.classList.toggle('zh',isZh);
+$('title').textContent=isZh?'🌸 每日普通話新聞':'🌿 每日英文新聞';
+$('intro').textContent=isZh?'練習書面語、拼音、生字和閱讀理解。':'練習英文閱讀、生字和理解（A2–B1）。';
+$('back').href=isZh?'mandarin-garden.html':'english-garden.html';
+$(isZh?'zh-tab':'en-tab').setAttribute('aria-current','page');
+const make=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+const append=(p,...nodes)=>p.append(...nodes);
+let editions=[];
+const safeLink=(url,label)=>{const a=make('a',label);try{const u=new URL(url);if(u.protocol==='https:'){a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';}}catch{}return a};
+function render(){
+ const item=editions.find(e=>e.date===$('date').value), root=$('content');root.replaceChildren();if(!item)return;
+ const entries=[];let num=0;
+ for(const story of item.stories){
+  const data=story[lang], article=make('article');
+  append(article,make('span','新聞 '+(item.stories.indexOf(story)+1),'badge'),make('h2',data.title));
+  const source=make('p',null,'source');append(source,document.createTextNode('原刊 '+story.published+' · '),safeLink(story.url,story.source+' 原文 ↗'));append(article,source);
+  const passage=make('div',null,'passage');for(const p of data.paragraphs)append(passage,make('p',p));append(article,passage);
+  const vocab=make('details');append(vocab,make('summary',data.vocabulary.length+' 個生字'+(isZh?'・拼音':'・詞性')));
+  for(const [term,meta,meaning,example] of data.vocabulary){const w=make('div',null,'word');append(w,make('strong',term+' '),make('small',meta),make('div',meaning),make('p',example,'example'));append(vocab,w)}append(article,vocab);
+  append(article,make('h3',isZh?'閱讀理解':'Reading comprehension'));
+  for(const question of data.questions){const q=make('div',null,'question'),id='q'+(++num);append(q,make('b',num+'. '+question.q));const labels=[];
+   question.options.forEach((option,idx)=>{const label=make('label',null,'choice'),input=make('input');input.type='radio';input.name=id;input.value=String(idx);append(label,input,make('span',option));append(q,label);labels.push(label)});
+   const feedback=make('div',null,'feedback');feedback.hidden=true;append(q,feedback);append(article,q);entries.push({question,labels,feedback})}
+  const gist=make('details');append(gist,make('summary',isZh?'廣東話／普通話轉換提示':'廣東話大意（做完先睇）'),make('p',data.summary));append(article,gist);append(root,article)
+ }
+ const card=make('div',null,'result-card'), score=make('div',null,'results');score.setAttribute('role','status');const buttons=make('div',null,'buttons'),check=make('button','核對答案','btn'),reset=make('button','重新練習','btn secondary');check.type=reset.type='button';
+ check.onclick=()=>{let correct=0,answered=0;for(const {question,labels,feedback} of entries){let selected=-1;labels.forEach((l,i)=>{l.classList.remove('correct','incorrect');if(l.querySelector('input').checked)selected=i});if(selected>=0)answered++;if(selected===question.answer)correct++;labels[question.answer]?.classList.add('correct');if(selected!==-1&&selected!==question.answer)labels[selected]?.classList.add('incorrect');feedback.textContent=(selected===question.answer?'✅ ':selected<0?'未作答 · ':'❌ ')+question.why;feedback.hidden=false}score.textContent='答對 '+correct+' / '+entries.length+' 題（已作答 '+answered+' 題）';};
+ reset.onclick=()=>{for(const {labels,feedback} of entries){labels.forEach(l=>{l.querySelector('input').checked=false;l.classList.remove('correct','incorrect')});feedback.hidden=true}score.textContent='';$('content').scrollIntoView({block:'start',behavior:'smooth'})};append(buttons,check,reset);append(card,score,buttons);append(root,card)
+}
+fetch('daily-news.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{
+ editions=(data.editions||[]).filter(e=>e.date&&Array.isArray(e.stories)&&e.stories.length&&e.stories.every(s=>s[lang])).sort((a,b)=>b.date.localeCompare(a.date));if(!editions.length)throw Error('no editions');$('date').replaceChildren();for(const e of editions){const opt=make('option',e.date);opt.value=e.date;append($('date'),opt)}$('status').textContent='最新：'+editions[0].date;$('date').onchange=render;render()
+}).catch(()=>{$('date').disabled=true;$('status').textContent='暫時未能載入';$('content').replaceChildren(make('p','暫時讀唔到新聞資料，請稍後重新整理。','error'))})
+})();
+</script></body></html>
