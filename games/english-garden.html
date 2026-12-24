@@ -241,6 +241,7 @@ button.on-fast{background:#fff3e0!important;border-color:#ff9800!important;color
       <div><h3>新聞閱讀理解</h3><p>每級 100 關 · 每關 20 題 · 附來源</p></div>
     </button>
   </div>
+  <a class="card news-card" href="daily-news.html?lang=en" style="text-decoration:none;color:inherit;margin:0 0 12px;border-color:#a5d6a7"><div class="ic">🗞️</div><div><h3>每日最新英文新聞</h3><p>每日更新 · 生字＋閱讀理解 · 可選日期</p></div></a>
 </section>
 
 <section class="screen" id="sc-list">
@@ -2271,6 +2272,7 @@ function egStudyHeader(title,level){document.getElementById('study-title').textC
 function egStudyText(value){return esc(value).replace(/\n/g,'<br>');}
 function openStudy(mode){egStudyScreen={mode:mode,level:st.s.level,stage:'list',filter:''};egStudyList();show('sc-study');}
 function egStudyList(){var screen=egStudyScreen,level=screen.level,mode=screen.mode;screen.stage='list';egStudyHeader(mode==='translate'?'中英文翻譯':'新聞閱讀理解',level);var hold=document.getElementById('study-body');hold.innerHTML='<div class="card study-intro"><b>100 關 · 每關 20 題</b><p>'+(mode==='translate'?'每關 20 句不同內容：10 題英譯中、10 題中譯英。完成後可看參考譯文。':'100 篇不同新聞節選，附原刊日期、來源及答案證據。四個級別使用不同文章。')+'</p><input type="search" id="study-search" placeholder="搜尋課程或主題" aria-label="搜尋課程或主題"></div><div id="study-lessons"></div>';
+ if(mode==='reading'){var dailyLink=document.createElement('a');dailyLink.className='card news-card';dailyLink.href='daily-news.html?lang=en';dailyLink.style.cssText='text-decoration:none;color:inherit;margin-bottom:12px';dailyLink.innerHTML='<div class="ic">🗞️</div><div><h3>每日最新英文新聞</h3><p>每日更新 · 生字＋閱讀理解</p></div>';hold.prepend(dailyLink);}
  var list=hold.querySelector('#study-lessons'),lessons=egStudyLessons(mode,level),progress=egStudyProgress();
  function paint(value){list.innerHTML='';var filter=String(value||'').toLowerCase(),fragment=document.createDocumentFragment();lessons.filter(function(L){return !filter||L.title.toLowerCase().includes(filter)||String(L.index+1)===filter;}).forEach(function(L){var record=progress[L.id],answered=record?record.answers.filter(function(a){return a!==null;}).length:0,row=document.createElement('div');row.className='study-lesson-row';var open=document.createElement('button');open.type='button';open.className='path-item'+(answered===20?' done':'');open.setAttribute('data-study-lesson',L.id);open.innerHTML='<div class="num">'+(L.index+1)+'</div><div class="info"><b>'+esc(L.title)+'</b><span>'+answered+'/20 題'+(L.article?' · '+esc(L.article.source)+' · '+L.article.date:' · 雙向翻譯')+'</span></div>';open.onclick=function(){egStudyOpen(L);};row.appendChild(open);row.appendChild(egFavoriteButton(egStudyRef(L)));fragment.appendChild(row);});if(!fragment.childNodes.length)list.innerHTML='<p class="hint">找不到符合搜尋的課程。</p>';else list.appendChild(fragment);}
  hold.querySelector('#study-search').oninput=function(){paint(this.value);};paint('');}
