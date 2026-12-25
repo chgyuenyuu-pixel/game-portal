@@ -438,6 +438,445 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "source": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882804-20261225.htm",
+          "published": "2026-12-25",
+          "en": {
+            "title": "Christmas Brings More Business to Hong Kong",
+            "paragraphs": [
+              "Hotels and restaurants in Hong Kong are having a busy Christmas, industry representatives told RTHK on December 25. They expect more than nine in ten hotel rooms to be occupied during the Christmas and New Year holidays.",
+              "Hotel room prices are between 10 and 15 percent higher than a year ago, according to one representative. Some popular restaurants in Central and Tsim Sha Tsui have also received more bookings than last Christmas. Many visitors from the mainland are expected to arrive over the weekend.",
+              "A restaurant industry leader estimates that Hong Kong eateries earned HK$350 million on Christmas Eve. That is not a record, but it is relatively high compared with the years since the pandemic. The figures suggest that holiday celebrations can support local businesses."
+            ],
+            "vocabulary": [
+              [
+                "representative",
+                "n.",
+                "代表",
+                "A company representative spoke to the press."
+              ],
+              [
+                "occupy",
+                "v.",
+                "佔用、入住",
+                "Guests occupy most of the rooms."
+              ],
+              [
+                "booking",
+                "n.",
+                "預訂",
+                "I made a booking for two people."
+              ],
+              [
+                "popular",
+                "adj.",
+                "受歡迎的",
+                "This café is popular with tourists."
+              ],
+              [
+                "estimate",
+                "v./n.",
+                "估計",
+                "We estimate that 50 people will attend."
+              ],
+              [
+                "eatery",
+                "n.",
+                "食肆、餐廳",
+                "They ate at a small local eatery."
+              ],
+              [
+                "record",
+                "n.",
+                "紀錄",
+                "Sales reached a new record."
+              ],
+              [
+                "relatively",
+                "adv.",
+                "相對地",
+                "This hotel is relatively cheap."
+              ],
+              [
+                "support",
+                "v.",
+                "支持、帶動",
+                "Tourists support local shops."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What is the main idea of the article?",
+                "options": [
+                  "Hotels will close during the holidays.",
+                  "Holiday spending is helping hotels and restaurants.",
+                  "Hong Kong restaurants are all getting cheaper."
+                ],
+                "answer": 1,
+                "why": "文章重點係聖誕假期帶動酒店同餐飲生意。"
+              },
+              {
+                "q": "How much higher are hotel room prices than a year ago?",
+                "options": [
+                  "10–15 percent",
+                  "50 percent",
+                  "90 percent"
+                ],
+                "answer": 0,
+                "why": "第二段指房價按年升10–15%。"
+              },
+              {
+                "q": "The HK$350 million estimate was a new record.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "第三段明確話呢個金額唔係新紀錄。"
+              },
+              {
+                "q": "What does ‘relatively’ mean here?",
+                "options": [
+                  "Compared with something else",
+                  "Suddenly",
+                  "Without any reason"
+                ],
+                "answer": 0,
+                "why": "relatively 即係與其他情況比較之下。"
+              }
+            ],
+            "summary": "酒店業預計聖誕及新年入住率超過九成，房價按年升10–15%。業界估計平安夜餐飲收入達3.5億港元，屬疫後較高水平，但並非歷史新高。"
+          },
+          "zh": {
+            "title": "聖誕節帶動香港酒店及餐飲業生意",
+            "paragraphs": [
+              "12月25日，香港酒店及餐飲業界代表表示，聖誕節期間的生意相當繁忙。業界預計，聖誕節和元旦假期的酒店入住率將超過九成。",
+              "據業界代表介紹，酒店房價比去年同期高出一成至一成半。中環和尖沙咀部分受歡迎的餐廳也比去年有更多顧客預訂。預計週末將有不少內地旅客到港。",
+              "餐飲業代表估計，平安夜全港食肆的營業額達3.5億港元。雖然沒有創下歷史新高，但與疫情後的幾年相比，已屬較高水平。節日活動有望帶動本地商戶生意。"
+            ],
+            "vocabulary": [
+              [
+                "業界",
+                "yè jiè",
+                "某個行業嘅人士或企業",
+                "業界對明年的發展充滿信心。"
+              ],
+              [
+                "入住率",
+                "rù zhù lǜ",
+                "已入住酒店房間比例",
+                "假期的酒店入住率很高。"
+              ],
+              [
+                "預計",
+                "yù jì",
+                "預先估計",
+                "預計明天會下雨。"
+              ],
+              [
+                "同期",
+                "tóng qī",
+                "相同嘅時間段",
+                "今年的銷售額高於去年同期。"
+              ],
+              [
+                "預訂",
+                "yù dìng",
+                "預先訂位或訂購",
+                "我們已經預訂了酒店。"
+              ],
+              [
+                "營業額",
+                "yíng yè é",
+                "做生意嘅收入總額",
+                "這家店的營業額有所增加。"
+              ],
+              [
+                "創下",
+                "chuàng xià",
+                "取得新紀錄或成績",
+                "她創下了新的紀錄。"
+              ],
+              [
+                "相比",
+                "xiāng bǐ",
+                "比較之下",
+                "與去年相比，今年比較繁忙。"
+              ],
+              [
+                "帶動",
+                "dài dòng",
+                "促進、推動",
+                "旅遊業帶動了當地經濟。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "文章主要講述甚麼？",
+                "options": [
+                  "酒店將在假期停業",
+                  "節日消費帶動酒店和餐飲生意",
+                  "香港所有餐廳都降價"
+                ],
+                "answer": 1,
+                "why": "全文講述酒店與食肆喺聖誕節嘅生意情況。"
+              },
+              {
+                "q": "業界預計酒店入住率會超過多少？",
+                "options": [
+                  "五成",
+                  "七成",
+                  "九成"
+                ],
+                "answer": 2,
+                "why": "第一段提到預計入住率超過九成。"
+              },
+              {
+                "q": "平安夜餐飲營業額創下歷史新高。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "第三段指出金額屬疫後較高水平，並非新紀錄。"
+              },
+              {
+                "q": "「去年同期」是指甚麼？",
+                "options": [
+                  "去年相同的時間段",
+                  "明年同一時間",
+                  "去年任何一天"
+                ],
+                "answer": 0,
+                "why": "同期表示相同嘅時間段。"
+              }
+            ],
+            "summary": "普通話轉換提示：廣東話「訂房」「生意好咗」「比舊年貴」可說成「預訂房間」「生意有所改善」「比去年價格更高」。"
+          }
+        },
+        {
+          "source": "RTHK · Reuters（核對）",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm?archive_date=2026-12-24",
+          "published": "2026-12-24",
+          "en": {
+            "title": "China and the US Extend Their Trade Truce",
+            "paragraphs": [
+              "China and the United States have agreed to keep their temporary trade deal in place for another six months. China's Ministry of Commerce confirmed the news on December 24. The new deadline is July 10, 2027.",
+              "The agreement helps limit tariffs, which are taxes on imported goods. It also keeps supplies of important minerals moving from China to the United States. Both governments plan to continue talks on trade matters.",
+              "For companies that buy and sell products across borders, a longer agreement may make it easier to plan ahead. However, the two countries still disagree about US restrictions on exports of advanced computer chips. The trade truce may reduce some uncertainty, but it does not mean that every economic dispute has ended."
+            ],
+            "vocabulary": [
+              [
+                "temporary",
+                "adj.",
+                "暫時的",
+                "The shop has a temporary entrance."
+              ],
+              [
+                "trade deal",
+                "n.",
+                "貿易協議",
+                "The countries signed a trade deal."
+              ],
+              [
+                "extend",
+                "v.",
+                "延長",
+                "The library will extend its opening hours."
+              ],
+              [
+                "deadline",
+                "n.",
+                "限期",
+                "The deadline for applications is Friday."
+              ],
+              [
+                "tariff",
+                "n.",
+                "關稅",
+                "A tariff can raise the price of imported goods."
+              ],
+              [
+                "imported",
+                "adj.",
+                "進口的",
+                "This shop sells imported fruit."
+              ],
+              [
+                "supply",
+                "n.",
+                "供應",
+                "The island needs a reliable water supply."
+              ],
+              [
+                "restriction",
+                "n.",
+                "限制",
+                "There is a restriction on parking here."
+              ],
+              [
+                "dispute",
+                "n.",
+                "爭端、糾紛",
+                "The two companies resolved their dispute."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "When will the extended trade truce end?",
+                "options": [
+                  "January 10, 2027",
+                  "July 10, 2027",
+                  "December 24, 2027"
+                ],
+                "answer": 1,
+                "why": "新限期係2027年7月10日。"
+              },
+              {
+                "q": "What are tariffs?",
+                "options": [
+                  "Taxes on imported goods",
+                  "Types of minerals",
+                  "Computer programs"
+                ],
+                "answer": 0,
+                "why": "第二段解釋 tariff 係進口貨物關稅。"
+              },
+              {
+                "q": "The two countries have resolved all their trade disagreements.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "文章尾段指出，先進晶片出口限制方面仍有分歧。"
+              },
+              {
+                "q": "Why might a longer deal help businesses?",
+                "options": [
+                  "It guarantees that every product is free.",
+                  "It stops companies from selling goods.",
+                  "It can make future business planning easier."
+                ],
+                "answer": 2,
+                "why": "協議延長可減少部分不確定性，方便企業規劃。"
+              }
+            ],
+            "summary": "中美將貿易休戰安排延長六個月至2027年7月10日，有助限制關稅及維持重要礦產供應。不過先進晶片出口限制等分歧仍然存在。"
+          },
+          "zh": {
+            "title": "中美同意延長貿易休戰安排",
+            "paragraphs": [
+              "中國與美國同意延長現有貿易休戰安排六個月。中國商務部於12月24日確認消息，新期限為2027年7月10日。",
+              "這項安排有助於限制關稅，並維持中國向美國供應重要礦產。關稅是對進口商品徵收的一種稅項。雙方表示將繼續就經貿問題進行磋商。",
+              "對從事跨境貿易的企業而言，延長協議有助於降低部分不確定性，讓企業更容易規劃未來的業務。然而，雙方在先進電腦晶片的出口限制方面仍然存在分歧。達成這項安排並不代表所有經貿爭端已經解決。"
+            ],
+            "vocabulary": [
+              [
+                "延長",
+                "yán cháng",
+                "加長時間",
+                "商場將延長營業時間。"
+              ],
+              [
+                "休戰",
+                "xiū zhàn",
+                "暫時停止對抗",
+                "雙方同意延長休戰安排。"
+              ],
+              [
+                "期限",
+                "qī xiàn",
+                "限期",
+                "申請期限為下星期五。"
+              ],
+              [
+                "關稅",
+                "guān shuì",
+                "進出口貨物嘅稅",
+                "關稅可能影響商品價格。"
+              ],
+              [
+                "徵收",
+                "zhēng shōu",
+                "依法收取",
+                "政府依法徵收稅款。"
+              ],
+              [
+                "磋商",
+                "cuō shāng",
+                "商討、協商",
+                "兩家公司正在磋商合作方案。"
+              ],
+              [
+                "從事",
+                "cóng shì",
+                "做、參與某種工作",
+                "她從事零售業。"
+              ],
+              [
+                "不確定性",
+                "bù què dìng xìng",
+                "未能確定結果嘅情況",
+                "市場仍然存在不確定性。"
+              ],
+              [
+                "分歧",
+                "fēn qí",
+                "意見或立場唔一致",
+                "雙方在價格方面存在分歧。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "新貿易休戰期限是何時？",
+                "options": [
+                  "2027年1月10日",
+                  "2027年7月10日",
+                  "2027年12月24日"
+                ],
+                "answer": 1,
+                "why": "第一段指新期限為2027年7月10日。"
+              },
+              {
+                "q": "關稅是甚麼？",
+                "options": [
+                  "對進口商品徵收的稅項",
+                  "一種電腦晶片",
+                  "企業之間的貸款"
+                ],
+                "answer": 0,
+                "why": "第二段解釋關稅係進口商品嘅稅。"
+              },
+              {
+                "q": "中美已經解決所有經貿爭端。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "第三段指出出口限制仍有分歧。"
+              },
+              {
+                "q": "延長協議可能對企業有何幫助？",
+                "options": [
+                  "使所有商品免費",
+                  "降低部分不確定性，方便規劃",
+                  "令企業停止經營"
+                ],
+                "answer": 1,
+                "why": "第三段說明協議有助企業規劃未來業務。"
+              }
+            ],
+            "summary": "普通話轉換提示：廣東話「傾數」「延遲個限期」「意見唔同」可改成「磋商」「延長期限」「存在分歧」。"
+          }
+        }
+      ]
     }
   ]
 }
