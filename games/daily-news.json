@@ -877,6 +877,445 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "source": "RTHK（12月26日）；香港政府新聞公報（12月25日）",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882878-20261226.htm",
+          "published": "2026-12-26",
+          "en": {
+            "title": "Hong Kong Faces a Cold Weekend",
+            "paragraphs": [
+              "Cooler weather arrived in Hong Kong during the Christmas holiday. On Saturday morning, December 26, temperatures in many parts of the city reached 12 degrees Celsius or lower. The Hong Kong Observatory said the weather would remain cold at the start and end of the day.",
+              "Although the skies were expected to become clearer, the daytime high was forecast to be only about 14 degrees. Some parts of the New Territories could be especially cold, and ice might form on high ground. Urban temperatures could fall to around nine degrees on Sunday morning.",
+              "The government opened 18 temporary shelters on Christmas Day. They offer people in need a warm place to rest, with free bedding, hot food and hot water."
+            ],
+            "vocabulary": [
+              [
+                "temperature",
+                "n.",
+                "氣溫；溫度",
+                "The temperature dropped overnight."
+              ],
+              [
+                "reach",
+                "v.",
+                "達到",
+                "The temperature reached ten degrees."
+              ],
+              [
+                "remain",
+                "v.",
+                "維持；仍然係",
+                "The weather will remain cold."
+              ],
+              [
+                "forecast",
+                "n./v.",
+                "預測；預報",
+                "The forecast says it will rain."
+              ],
+              [
+                "daytime",
+                "n./adj.",
+                "日間；日間嘅",
+                "Daytime temperatures are higher."
+              ],
+              [
+                "form",
+                "v.",
+                "形成",
+                "Ice can form on wet roads."
+              ],
+              [
+                "urban",
+                "adj.",
+                "市區嘅",
+                "Urban areas have many buildings."
+              ],
+              [
+                "temporary",
+                "adj.",
+                "臨時嘅",
+                "The shop has a temporary entrance."
+              ],
+              [
+                "shelter",
+                "n.",
+                "庇護所；避寒中心",
+                "The shelter provides a warm place to sleep."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What is the main topic?",
+                "options": [
+                  "A new Christmas shopping centre",
+                  "Cold weather and help for people in need",
+                  "A plan to build more homes"
+                ],
+                "answer": 1,
+                "why": "文章講降溫、天氣預測同避寒中心。"
+              },
+              {
+                "q": "What is the expected urban minimum on Sunday morning?",
+                "options": [
+                  "Around 9°C",
+                  "Around 14°C",
+                  "Around 23°C"
+                ],
+                "answer": 0,
+                "why": "星期日朝早市區最低溫預計約9度。"
+              },
+              {
+                "q": "What does 'temporary' mean?",
+                "options": [
+                  "Very expensive",
+                  "Open forever",
+                  "For a limited period"
+                ],
+                "answer": 2,
+                "why": "temporary 即係臨時、唔係永久。"
+              },
+              {
+                "q": "True or false: Clearer skies mean the weather will definitely be warm.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "天色轉晴都唔代表暖，日間最高只預計約14度。"
+              }
+            ],
+            "summary": "香港聖誕假期轉凍，今日好多地方得12度或以下，聽朝市區可能得9度。政府已開放18間臨時避寒中心。補充來源：https://www.info.gov.hk/gia/general/202612/25/P2026122500453.htm"
+          },
+          "zh": {
+            "title": "香港周末氣溫下降，各區開放避寒中心",
+            "paragraphs": [
+              "聖誕假期期間，香港迎來寒冷天氣。12月26日早上，多個地區的氣溫降至攝氏12度或以下。香港天文台預計，當天早晚仍然寒冷。",
+              "雖然白天天氣將逐漸轉晴，但最高氣溫預計只有14度左右。新界部分地區可能特別寒冷，高地也可能出現結冰現象。預計星期日早上市區最低氣溫約為9度。",
+              "政府已於聖誕節當天開放18間臨時避寒中心，為有需要的市民提供溫暖的休息場所，以及免費的寢具、熱食和熱水。"
+            ],
+            "vocabulary": [
+              [
+                "氣溫",
+                "qì wēn",
+                "氣溫",
+                "今天的氣溫比昨天低。"
+              ],
+              [
+                "降至",
+                "jiàng zhì",
+                "跌到",
+                "氣溫降至十度。"
+              ],
+              [
+                "預計",
+                "yù jì",
+                "預計",
+                "明天預計會下雨。"
+              ],
+              [
+                "逐漸",
+                "zhú jiàn",
+                "慢慢；逐步",
+                "天氣逐漸轉暖。"
+              ],
+              [
+                "轉晴",
+                "zhuǎn qíng",
+                "天氣變晴朗",
+                "下午天氣可能轉晴。"
+              ],
+              [
+                "結冰",
+                "jié bīng",
+                "結冰",
+                "水面結冰了。"
+              ],
+              [
+                "市區",
+                "shì qū",
+                "市區",
+                "市區的交通很方便。"
+              ],
+              [
+                "臨時",
+                "lín shí",
+                "臨時",
+                "這是一個臨時安排。"
+              ],
+              [
+                "寢具",
+                "qǐn jù",
+                "床上用品",
+                "旅館提供乾淨的寢具。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "這篇文章主要介紹什麼？",
+                "options": [
+                  "寒冷天氣和避寒措施",
+                  "聖誕購物優惠",
+                  "新住宅的售價"
+                ],
+                "answer": 0,
+                "why": "文章介紹香港降溫同政府避寒措施。"
+              },
+              {
+                "q": "星期日早上市區最低氣溫預計為多少？",
+                "options": [
+                  "14度左右",
+                  "9度左右",
+                  "23度左右"
+                ],
+                "answer": 1,
+                "why": "文中指出星期日市區最低氣溫約9度。"
+              },
+              {
+                "q": "「逐漸」的意思是什麼？",
+                "options": [
+                  "突然",
+                  "永遠",
+                  "慢慢地"
+                ],
+                "answer": 2,
+                "why": "逐漸即係慢慢發生變化。"
+              },
+              {
+                "q": "判斷：避寒中心免費提供熱食和熱水。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "最後一段有明確寫到。"
+              }
+            ],
+            "summary": "廣東話「聽朝市區可能得九度，出街記得着多件衫。」→ 普通話「明天早上市區可能只有九度，出門記得多穿一件衣服。」補充來源：https://www.info.gov.hk/gia/general/202612/25/P2026122500453.htm"
+          }
+        },
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+          "published": "2026-12-25",
+          "en": {
+            "title": "Japan Plans a Record Budget for 2027",
+            "paragraphs": [
+              "On December 25, Japan's cabinet approved a spending plan worth 151.7 trillion yen for the next financial year. The plan is larger than any previous annual budget. It aims to support economic growth through government investment and other spending. The financial year starts in April 2027.",
+              "The government expects to receive 99.8 trillion yen in taxes. Higher prices and strong business profits are helping the government collect more money. It plans to borrow 39.5 trillion yen in new government bonds.",
+              "However, some economists are worried about the country's finances in the longer term. If interest rates rise, the government will have to spend more money to pay interest on its debt. A weaker economy could also reduce tax income."
+            ],
+            "vocabulary": [
+              [
+                "cabinet",
+                "n.",
+                "內閣",
+                "The cabinet discussed the new plan."
+              ],
+              [
+                "approve",
+                "v.",
+                "批准",
+                "The manager approved the request."
+              ],
+              [
+                "budget",
+                "n.",
+                "預算",
+                "We have a small monthly budget."
+              ],
+              [
+                "financial year",
+                "n.",
+                "財政年度",
+                "The financial year begins in April."
+              ],
+              [
+                "investment",
+                "n.",
+                "投資",
+                "The city needs more investment in transport."
+              ],
+              [
+                "profit",
+                "n.",
+                "利潤",
+                "The shop made a profit last month."
+              ],
+              [
+                "borrow",
+                "v.",
+                "借入",
+                "She borrowed money from a bank."
+              ],
+              [
+                "government bond",
+                "n.",
+                "政府債券",
+                "Investors can buy a government bond."
+              ],
+              [
+                "debt",
+                "n.",
+                "債務",
+                "The company wants to reduce its debt."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What did Japan's cabinet approve?",
+                "options": [
+                  "A new school timetable",
+                  "A new train station",
+                  "A record spending plan"
+                ],
+                "answer": 2,
+                "why": "日本內閣批准創紀錄嘅預算案。"
+              },
+              {
+                "q": "How much tax income does the government expect?",
+                "options": [
+                  "39.5 trillion yen",
+                  "99.8 trillion yen",
+                  "151.7 trillion yen"
+                ],
+                "answer": 1,
+                "why": "99.8萬億日圓係預計稅收；其他數字分別係新發債同總預算。"
+              },
+              {
+                "q": "In this article, what does 'debt' mean?",
+                "options": [
+                  "Money that must be repaid",
+                  "Money earned from sales",
+                  "A type of shop"
+                ],
+                "answer": 0,
+                "why": "debt 即係欠款或債務。"
+              },
+              {
+                "q": "True or false: Higher interest rates could make government debt more expensive.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0,
+                "why": "利率上升可能令政府要支付更多利息。"
+              }
+            ],
+            "summary": "日本內閣通過2027財年151.7萬億日圓預算，預計稅收99.8萬億，新發債39.5萬億。收入仍係預測；利息開支上升同經濟轉弱都係風險。"
+          },
+          "zh": {
+            "title": "日本內閣通過創紀錄的新年度預算",
+            "paragraphs": [
+              "12月25日，日本內閣批准下一財政年度的預算案，支出總額達151.7萬億日圓，創下歷史新高。政府希望通過公共投資及其他支出推動經濟增長。新財政年度將於2027年4月開始。",
+              "政府預計稅收將達99.8萬億日圓。物價上升和企業利潤表現良好，有助增加政府收入。政府計劃新發行39.5萬億日圓的國債。",
+              "不過，一些經濟學家對日本長期財政狀況表示擔憂。如果利率上升，政府可能需要支付更多債務利息。如果經濟轉弱，稅收也可能減少。"
+            ],
+            "vocabulary": [
+              [
+                "內閣",
+                "nèi gé",
+                "內閣",
+                "內閣通過了新的計劃。"
+              ],
+              [
+                "批准",
+                "pī zhǔn",
+                "批准",
+                "公司批准了這項申請。"
+              ],
+              [
+                "財政年度",
+                "cái zhèng nián dù",
+                "財政年度",
+                "新財政年度即將開始。"
+              ],
+              [
+                "預算案",
+                "yù suàn àn",
+                "預算案",
+                "政府公布了預算案。"
+              ],
+              [
+                "支出",
+                "zhī chū",
+                "開支",
+                "我們需要控制每月支出。"
+              ],
+              [
+                "稅收",
+                "shuì shōu",
+                "稅收",
+                "政府的稅收有所增加。"
+              ],
+              [
+                "利潤",
+                "lì rùn",
+                "盈利；利潤",
+                "這家公司的利潤有所增長。"
+              ],
+              [
+                "國債",
+                "guó zhài",
+                "國債；政府債券",
+                "政府計劃發行新的國債。"
+              ],
+              [
+                "擔憂",
+                "dān yōu",
+                "擔心",
+                "她對未來的開支感到擔憂。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "日本政府希望通過這份預算案達到什麼目的？",
+                "options": [
+                  "縮短假期",
+                  "推動經濟增長",
+                  "取消所有稅收"
+                ],
+                "answer": 1,
+                "why": "首段講政府希望推動經濟增長。"
+              },
+              {
+                "q": "新財政年度的預計稅收是多少？",
+                "options": [
+                  "151.7萬億日圓",
+                  "39.5萬億日圓",
+                  "99.8萬億日圓"
+                ],
+                "answer": 2,
+                "why": "第二段說明預計稅收為99.8萬億日圓。"
+              },
+              {
+                "q": "「擔憂」與下列哪個詞語意思最接近？",
+                "options": [
+                  "放心",
+                  "擔心",
+                  "慶祝"
+                ],
+                "answer": 1,
+                "why": "擔憂即係擔心。"
+              },
+              {
+                "q": "判斷：如果經濟轉弱，稅收一定會增加。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "文章話經濟轉弱可能令稅收減少。"
+              }
+            ],
+            "summary": "廣東話「政府使多咗錢，但又預多咗稅收。」→ 普通話「政府增加了支出，但也預計稅收會有所增長。」注意：預計並不等於實際收入。"
+          }
+        }
+      ]
     }
   ]
 }
