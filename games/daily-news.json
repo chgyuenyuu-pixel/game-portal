@@ -1316,6 +1316,445 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "stories": [
+        {
+          "source": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882908-20261226.htm?archive_date=2026-12-26",
+          "published": "2026-12-26",
+          "en": {
+            "title": "Hong Kong Prepares for the Holiday Return Rush",
+            "paragraphs": [
+              "As the Christmas break comes to an end, many travellers are expected to return to Hong Kong on Sunday, December 27. To handle the busy period, the Transport Department has asked companies to increase public transport services.",
+              "The MTR will provide more East Rail services between Admiralty and the border stations of Lo Wu and Lok Ma Chau. There will also be extra short-distance high-speed trains. Buses crossing the Hong Kong-Zhuhai-Macao Bridge, including its Golden Bus shuttle service, will run more often.",
+              "Officials have warned that drivers may face longer waiting times at some border crossings. Travellers are advised to plan ahead, allow enough time for their journeys and check the latest transport updates. They can also try to avoid peak hours."
+            ],
+            "vocabulary": [
+              [
+                "come to an end",
+                "phrase",
+                "結束",
+                "The long holiday is coming to an end."
+              ],
+              [
+                "traveller",
+                "n.",
+                "旅客",
+                "Many travellers take the train."
+              ],
+              [
+                "handle",
+                "v.",
+                "處理；應付",
+                "The station can handle large crowds."
+              ],
+              [
+                "increase",
+                "v./n.",
+                "增加",
+                "We need to increase the number of buses."
+              ],
+              [
+                "border crossing",
+                "n.",
+                "口岸；過境地點",
+                "This border crossing is busy today."
+              ],
+              [
+                "extra",
+                "adj.",
+                "額外嘅",
+                "The company added extra services."
+              ],
+              [
+                "shuttle service",
+                "n.",
+                "穿梭服務",
+                "A shuttle service connects the two terminals."
+              ],
+              [
+                "plan ahead",
+                "phrase",
+                "提早計劃",
+                "Plan ahead before your trip."
+              ],
+              [
+                "peak hours",
+                "n. pl.",
+                "繁忙時段",
+                "The roads are crowded during peak hours."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "Why are transport companies increasing their services?",
+                "options": [
+                  "Because many people are expected to return after Christmas",
+                  "Because the rail network will close",
+                  "Because fewer travellers are using buses"
+                ],
+                "answer": 0,
+                "why": "聖誕假期結束，預計有大量旅客返港。"
+              },
+              {
+                "q": "Which service will also run more often?",
+                "options": [
+                  "Ferries to Japan",
+                  "Golden Bus shuttle services",
+                  "Airport taxis only"
+                ],
+                "answer": 1,
+                "why": "第二段提到港珠澳大橋金巴加密班次。"
+              },
+              {
+                "q": "What does 'plan ahead' mean?",
+                "options": [
+                  "Travel without thinking",
+                  "Cancel a journey",
+                  "Prepare before something happens"
+                ],
+                "answer": 2,
+                "why": "plan ahead 即係提前計劃。"
+              },
+              {
+                "q": "True or false: Drivers may need to wait longer at some crossings.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0,
+                "why": "最後一段話部分口岸輪候時間可能延長。"
+              }
+            ],
+            "summary": "聖誕假期就結束，預計今日返港人流多，東鐵、高鐵同金巴增加班次。當局提醒旅客預早計劃、避開繁忙時段。"
+          },
+          "zh": {
+            "title": "香港增加公共交通班次，應對假期返程高峰",
+            "paragraphs": [
+              "聖誕假期即將結束，預計12月27日星期日將有大批旅客返回香港。為了應對繁忙的返程高峰，香港運輸署要求公共交通營運商增加服務班次。",
+              "港鐵將加強金鐘至羅湖及落馬洲站的東鐵綫服務，高鐵也將增加短途班次。港珠澳大橋的穿梭巴士（金巴）及其他跨境巴士將加密班次。",
+              "有關部門提醒，部分口岸的車輛輪候時間可能延長。旅客應提前安排旅程，預留充足時間，留意最新交通資訊，並盡量避開高峰時段。"
+            ],
+            "vocabulary": [
+              [
+                "即將",
+                "jí jiāng",
+                "就嚟",
+                "假期即將結束。"
+              ],
+              [
+                "返程",
+                "fǎn chéng",
+                "回程",
+                "我們已經買好了返程車票。"
+              ],
+              [
+                "應對",
+                "yìng duì",
+                "應付",
+                "車站需要應對大量旅客。"
+              ],
+              [
+                "營運商",
+                "yíng yùn shāng",
+                "營運商",
+                "營運商將增加服務班次。"
+              ],
+              [
+                "班次",
+                "bān cì",
+                "班次",
+                "這條路線的班次較多。"
+              ],
+              [
+                "穿梭巴士",
+                "chuān suō bā shì",
+                "穿梭巴士",
+                "旅客可以乘坐穿梭巴士。"
+              ],
+              [
+                "跨境",
+                "kuà jìng",
+                "跨境",
+                "跨境交通十分繁忙。"
+              ],
+              [
+                "預留",
+                "yù liú",
+                "留定",
+                "出門前要預留足夠時間。"
+              ],
+              [
+                "高峰時段",
+                "gāo fēng shí duàn",
+                "繁忙時段",
+                "我會盡量避開高峰時段。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "運輸署為什麼要求增加公共交通服務？",
+                "options": [
+                  "因為所有口岸關閉",
+                  "因為預計有大批旅客返港",
+                  "因為旅客不再乘坐巴士"
+                ],
+                "answer": 1,
+                "why": "為應付假期後返港人流。"
+              },
+              {
+                "q": "哪種交通工具會加密班次？",
+                "options": [
+                  "金巴",
+                  "直升機",
+                  "日本新幹線"
+                ],
+                "answer": 0,
+                "why": "文中指出金巴及其他跨境巴士將加密。"
+              },
+              {
+                "q": "「預留充足時間」是什麼意思？",
+                "options": [
+                  "立即出門",
+                  "不需要計劃",
+                  "事先留下足夠時間"
+                ],
+                "answer": 2,
+                "why": "預留即係事先留定。"
+              },
+              {
+                "q": "判斷：當局建議旅客盡量避開高峰時段。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "最後一句正是這個建議。"
+              }
+            ],
+            "summary": "廣東話「搭金巴返香港，記住預多少少時間。」→ 普通話「乘坐金巴返回香港，記得多預留一些時間。」"
+          }
+        },
+        {
+          "source": "國家統計局（數據）／Reuters（核對）",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+          "published": "2026-12-27",
+          "en": {
+            "title": "China's Industrial Profits Rise, but Growth Is Uneven",
+            "paragraphs": [
+              "China released its latest industrial profit figures on December 27. Industrial companies with annual main-business revenue of at least 20 million yuan made about 7.45 trillion yuan in total profit between January and November. This was 14.8 percent higher than in the same period last year.",
+              "In November alone, profit growth was 4.9 percent compared with a year earlier, much slower than October's 20.1 percent. The results also varied widely between industries. Profits at computer and electronics manufacturers roughly doubled during the first eleven months, helped by demand for products related to artificial intelligence. In contrast, car manufacturers' profits fell by 28.5 percent.",
+              "These figures show that a strong result for industry as a whole does not mean every sector is doing well. Some businesses are growing while others face difficulties."
+            ],
+            "vocabulary": [
+              [
+                "industrial",
+                "adj.",
+                "工業嘅",
+                "The city has several industrial areas."
+              ],
+              [
+                "profit figure",
+                "n.",
+                "盈利數據",
+                "The firm released its latest profit figures."
+              ],
+              [
+                "total",
+                "adj./n.",
+                "總計；合計",
+                "The total cost is 200 dollars."
+              ],
+              [
+                "compared with",
+                "phrase",
+                "與……相比",
+                "Sales rose compared with last year."
+              ],
+              [
+                "growth",
+                "n.",
+                "增長",
+                "The company reported strong growth."
+              ],
+              [
+                "vary",
+                "v.",
+                "有所不同",
+                "Prices vary between shops."
+              ],
+              [
+                "manufacturer",
+                "n.",
+                "製造商",
+                "The manufacturer makes computers."
+              ],
+              [
+                "in contrast",
+                "phrase",
+                "相反；相比之下",
+                "This shop is busy. In contrast, the other is quiet."
+              ],
+              [
+                "sector",
+                "n.",
+                "行業；界別",
+                "The technology sector is growing."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What happened to total industrial profits between January and November?",
+                "options": [
+                  "They fell 14.8%",
+                  "They stayed the same",
+                  "They rose 14.8%"
+                ],
+                "answer": 2,
+                "why": "首段講總盈利按年增加14.8%。"
+              },
+              {
+                "q": "Which sector roughly doubled its profits in the first eleven months?",
+                "options": [
+                  "Computer and electronics manufacturing",
+                  "Car manufacturing",
+                  "All industrial businesses"
+                ],
+                "answer": 0,
+                "why": "第二段指出電腦及電子設備製造盈利約增加一倍。"
+              },
+              {
+                "q": "What does 'vary' mean here?",
+                "options": [
+                  "Remain identical",
+                  "Be different",
+                  "Stop completely"
+                ],
+                "answer": 1,
+                "why": "vary 即係有差異、唔一樣。"
+              },
+              {
+                "q": "True or false: The figures show that all industries are performing well.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "汽車製造業盈利下跌，行業表現並不一致。"
+              }
+            ],
+            "summary": "內地規模以上工業企業首11個月盈利按年升14.8%，但11月單月增幅放慢至4.9%。電腦、電子等製造業盈利約翻倍，汽車製造業跌28.5%。整體好唔等於每個行業都好。補充來源：https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+          },
+          "zh": {
+            "title": "內地工業企業利潤增長，行業表現不一",
+            "paragraphs": [
+              "12月27日，國家統計局公布最新工業企業利潤數據。今年1至11月，規模以上工業企業利潤總額約為7.45萬億元人民幣，比去年同期增長14.8%。",
+              "單看11月份，工業企業利潤同比增長4.9%，較10月份的20.1%明顯放緩。各行業的表現也有較大差異。受人工智能相關產品需求帶動，前11個月電腦、通信及其他電子設備製造業利潤約翻倍。相比之下，汽車製造業利潤下降28.5%。",
+              "這些數據說明，工業企業整體利潤增長，不代表每個行業的表現都同樣理想。有些企業業績上升，另一些企業仍面臨困難。"
+            ],
+            "vocabulary": [
+              [
+                "公布",
+                "gōng bù",
+                "公布",
+                "政府公布了最新數據。"
+              ],
+              [
+                "規模",
+                "guī mó",
+                "規模",
+                "這家企業的規模較大。"
+              ],
+              [
+                "利潤總額",
+                "lì rùn zǒng é",
+                "盈利總額",
+                "公司的利潤總額有所增加。"
+              ],
+              [
+                "同期",
+                "tóng qī",
+                "同一時期",
+                "今年收入高於去年同期。"
+              ],
+              [
+                "同比",
+                "tóng bǐ",
+                "按年比較",
+                "銷售額同比增長百分之五。"
+              ],
+              [
+                "放緩",
+                "fàng huǎn",
+                "放慢",
+                "經濟增長速度有所放緩。"
+              ],
+              [
+                "差異",
+                "chā yì",
+                "分別；差異",
+                "兩家公司的業績存在差異。"
+              ],
+              [
+                "翻倍",
+                "fān bèi",
+                "變成兩倍",
+                "今年的訂單數量翻倍了。"
+              ],
+              [
+                "面臨",
+                "miàn lín",
+                "面對",
+                "企業仍面臨許多困難。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "前11個月規模以上工業企業利潤同比增長多少？",
+                "options": [
+                  "28.5%",
+                  "4.9%",
+                  "14.8%"
+                ],
+                "answer": 2,
+                "why": "首段講今年首11個月盈利同比增長14.8%。"
+              },
+              {
+                "q": "哪個行業的利潤約翻倍？",
+                "options": [
+                  "汽車製造業",
+                  "電腦、通信及其他電子設備製造業",
+                  "所有行業"
+                ],
+                "answer": 1,
+                "why": "第二段講電子相關行業盈利約翻倍。"
+              },
+              {
+                "q": "「放緩」的意思是什麼？",
+                "options": [
+                  "速度變慢",
+                  "速度加快",
+                  "完全消失"
+                ],
+                "answer": 0,
+                "why": "放緩即係速度放慢。"
+              },
+              {
+                "q": "判斷：整體利潤增長代表所有行業的利潤都增加。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "汽車製造業盈利下跌，整體增長並不代表每個行業都增長。"
+              }
+            ],
+            "summary": "廣東話「總數升得幾靚，但唔係間間公司都賺多咗。」→ 普通話「整體數據表現不錯，但並不是每家公司的利潤都有所增加。」"
+          }
+        }
+      ]
     }
   ]
 }
