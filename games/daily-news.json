@@ -1755,6 +1755,445 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "source": "香港特區政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122400237.htm",
+          "published": "2026-12-28",
+          "en": {
+            "title": "Hong Kong Updates Its Talent Scheme University List",
+            "paragraphs": [
+              "On December 28, the Hong Kong government announced changes to the university list for its Top Talent Pass Scheme. The updated list will take effect on January 1, 2027. It will include 197 eligible universities and institutions, compared with 200 on the current list.",
+              "The scheme aims to attract talented people to Hong Kong. Two of its three categories are designed for graduates from eligible institutions. Work experience and the date of graduation are also important. Another category is based on an applicant's annual income, rather than the university they attended.",
+              "The latest changes reflect updated university rankings and a new route for including certain mainland Chinese universities. Under the new rule, one additional mainland university will join the list. Being on the list does not mean every graduate automatically qualifies."
+            ],
+            "vocabulary": [
+              [
+                "announce",
+                "v.",
+                "宣布",
+                "The government announced a new plan."
+              ],
+              [
+                "scheme",
+                "n.",
+                "計劃",
+                "The scheme helps people find work."
+              ],
+              [
+                "take effect",
+                "phrase",
+                "生效",
+                "The new rule will take effect next month."
+              ],
+              [
+                "eligible",
+                "adj.",
+                "符合資格嘅",
+                "Are you eligible for the programme?"
+              ],
+              [
+                "institution",
+                "n.",
+                "院校；機構",
+                "She studied at a local institution."
+              ],
+              [
+                "attract",
+                "v.",
+                "吸引",
+                "The festival attracts many visitors."
+              ],
+              [
+                "graduate",
+                "n.",
+                "畢業生",
+                "The company hired three graduates."
+              ],
+              [
+                "applicant",
+                "n.",
+                "申請人",
+                "Each applicant must fill in a form."
+              ],
+              [
+                "qualify",
+                "v.",
+                "符合資格",
+                "Not everyone will qualify for the discount."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "When will the new list take effect?",
+                "options": [
+                  "December 28, 2026",
+                  "January 1, 2027",
+                  "January 1, 2028"
+                ],
+                "answer": 1,
+                "why": "新名單於2027年1月1日生效。"
+              },
+              {
+                "q": "How many institutions will be included in the updated list?",
+                "options": [
+                  "200",
+                  "100",
+                  "197"
+                ],
+                "answer": 2,
+                "why": "新名單有197間院校，舊名單有200間。"
+              },
+              {
+                "q": "What does 'eligible' mean?",
+                "options": [
+                  "Meeting the required conditions",
+                  "Being very expensive",
+                  "Being closed"
+                ],
+                "answer": 0,
+                "why": "eligible 即係符合指定條件。"
+              },
+              {
+                "q": "True or false: Graduating from a listed university automatically guarantees eligibility.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "工作經驗、畢業日期等亦可能影響資格。"
+              }
+            ],
+            "summary": "香港高才通合資格院校名單將於2027年元旦更新，總數由200減至197；新增一項內地院校納入準則。入咗名單唔代表所有畢業生一定合資格。"
+          },
+          "zh": {
+            "title": "香港高才通更新合資格院校名單",
+            "paragraphs": [
+              "12月28日，香港特區政府公布高端人才通行證計劃的最新院校名單。新名單將於2027年1月1日生效，涵蓋197所符合資格的大學及院校，現行名單則包括200所。",
+              "該計劃旨在吸引人才來港發展。三類申請資格中，有兩類面向符合條件的院校畢業生，工作經驗及畢業日期也是重要因素。另一類則以申請人的年收入為依據，而非其就讀的院校。",
+              "這次更新反映最新的大學排名變動，並引入新的內地院校納入準則。此次有一所內地大學按新準則加入名單。院校列入名單，並不代表所有畢業生都自動符合申請條件。"
+            ],
+            "vocabulary": [
+              [
+                "公布",
+                "gōng bù",
+                "公布",
+                "政府公布了新的名單。"
+              ],
+              [
+                "生效",
+                "shēng xiào",
+                "生效",
+                "這項規定將於下月生效。"
+              ],
+              [
+                "涵蓋",
+                "hán gài",
+                "包括；涵蓋",
+                "這項服務涵蓋多個地區。"
+              ],
+              [
+                "現行",
+                "xiàn xíng",
+                "現時使用緊嘅",
+                "我們需要遵守現行規定。"
+              ],
+              [
+                "旨在",
+                "zhǐ zài",
+                "目的係",
+                "這項措施旨在改善交通。"
+              ],
+              [
+                "資格",
+                "zī gé",
+                "資格",
+                "請先確認申請資格。"
+              ],
+              [
+                "依據",
+                "yī jù",
+                "根據；依據",
+                "這是作出決定的依據。"
+              ],
+              [
+                "就讀",
+                "jiù dú",
+                "喺某間學校讀書",
+                "她曾在這所大學就讀。"
+              ],
+              [
+                "準則",
+                "zhǔn zé",
+                "準則；標準",
+                "公司制定了新的評估準則。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "更新後的名單什麼時候生效？",
+                "options": [
+                  "2027年1月1日",
+                  "2026年12月28日",
+                  "2028年1月1日"
+                ],
+                "answer": 0,
+                "why": "新名單將於2027年元旦生效。"
+              },
+              {
+                "q": "新名單共涵蓋多少所院校？",
+                "options": [
+                  "200所",
+                  "197所",
+                  "100所"
+                ],
+                "answer": 1,
+                "why": "首段寫明197所。"
+              },
+              {
+                "q": "「旨在」的意思是什麼？",
+                "options": [
+                  "已經結束",
+                  "沒有原因",
+                  "目的是"
+                ],
+                "answer": 2,
+                "why": "旨在即係目的係。"
+              },
+              {
+                "q": "判斷：所有名單內院校的畢業生都必然符合申請條件。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "其他條件如工作經驗和畢業日期亦重要。"
+              }
+            ],
+            "summary": "廣東話「間大學入咗名單，唔代表個個畢業生都申請到。」→ 普通話「這所大學被列入名單，並不代表每一位畢業生都符合申請條件。」"
+          }
+        },
+        {
+          "source": "新華社",
+          "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "published": "2026-12-28",
+          "en": {
+            "title": "China Begins Reviewing a Draft AI Law",
+            "paragraphs": [
+              "China's top legislative body began its first review of a draft law on artificial intelligence (AI) on December 28. The draft contains six chapters and 81 articles. It covers the development and governance of AI, as well as international cooperation.",
+              "The proposed law aims to encourage research, innovation and the use of AI in different industries. It also calls for rules to manage safety risks throughout the life of AI systems. Different types and levels of AI would be regulated according to their characteristics, with special rules for key AI systems.",
+              "The draft also discusses ethical principles and legal responsibilities when safety duties are not met. It encourages cooperation with other countries on AI rules. This is the first review of a proposal, not the final adoption of a law."
+            ],
+            "vocabulary": [
+              [
+                "legislative body",
+                "n.",
+                "立法機關",
+                "The legislative body discussed a new bill."
+              ],
+              [
+                "draft law",
+                "n.",
+                "法律草案",
+                "Officials are reviewing a draft law."
+              ],
+              [
+                "review",
+                "v./n.",
+                "審議；檢視",
+                "The team will review the proposal."
+              ],
+              [
+                "governance",
+                "n.",
+                "治理；管治",
+                "Good governance helps organisations work well."
+              ],
+              [
+                "cooperation",
+                "n.",
+                "合作",
+                "The project needs international cooperation."
+              ],
+              [
+                "innovation",
+                "n.",
+                "創新",
+                "Innovation can improve daily life."
+              ],
+              [
+                "regulate",
+                "v.",
+                "規管",
+                "Governments regulate some industries."
+              ],
+              [
+                "ethical",
+                "adj.",
+                "道德倫理嘅",
+                "AI raises important ethical questions."
+              ],
+              [
+                "responsibility",
+                "n.",
+                "責任",
+                "Safety is everyone's responsibility."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What happened on December 28?",
+                "options": [
+                  "The final AI law took effect",
+                  "AI research ended",
+                  "A draft AI law entered its first review"
+                ],
+                "answer": 2,
+                "why": "係草案首次審議，並非已經正式立法。"
+              },
+              {
+                "q": "How many articles does the draft contain?",
+                "options": [
+                  "Six",
+                  "81",
+                  "100"
+                ],
+                "answer": 1,
+                "why": "草案有6章、81條。"
+              },
+              {
+                "q": "What does 'regulate' mean here?",
+                "options": [
+                  "Control through rules",
+                  "Remove all technology",
+                  "Buy new equipment"
+                ],
+                "answer": 0,
+                "why": "regulate 即係透過規則進行規管。"
+              },
+              {
+                "q": "True or false: The proposal focuses only on AI development and ignores safety.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "第二段講促進創新同管理安全風險。"
+              }
+            ],
+            "summary": "內地人工智能法草案首次提交審議，共6章81條，涵蓋發展、治理、安全、倫理及國際合作。依家係草案階段，唔係正式法律已生效。"
+          },
+          "zh": {
+            "title": "內地人工智能法草案首次提交審議",
+            "paragraphs": [
+              "12月28日，人工智能法草案首次提交全國人大常委會審議。這份草案共分為6章、81條，內容涉及人工智能的發展、治理和國際合作。",
+              "草案希望鼓勵技術研發、創新及人工智能在各行業的應用，同時提出建立涵蓋人工智能系統全生命週期的安全風險管理制度。草案建議按不同類型及級別進行監管，並對關鍵人工智能作出專門規定。",
+              "此外，草案還涉及倫理準則、安全義務和相關法律責任，並鼓勵各國在人工智能規則方面加強合作。這次屬於草案的首次審議，並不等於法律已正式通過或生效。"
+            ],
+            "vocabulary": [
+              [
+                "草案",
+                "cǎo àn",
+                "草案",
+                "這份草案仍在討論中。"
+              ],
+              [
+                "審議",
+                "shěn yì",
+                "審議",
+                "委員會將審議新方案。"
+              ],
+              [
+                "治理",
+                "zhì lǐ",
+                "治理；管治",
+                "人工智能治理需要多方合作。"
+              ],
+              [
+                "研發",
+                "yán fā",
+                "研究同開發",
+                "公司正在研發新產品。"
+              ],
+              [
+                "生命週期",
+                "shēng mìng zhōu qī",
+                "生命週期",
+                "我們需要考慮產品的整個生命週期。"
+              ],
+              [
+                "監管",
+                "jiān guǎn",
+                "監管",
+                "政府需要加強安全監管。"
+              ],
+              [
+                "倫理",
+                "lún lǐ",
+                "倫理；道德",
+                "人工智能涉及倫理問題。"
+              ],
+              [
+                "義務",
+                "yì wù",
+                "義務",
+                "公司有保護用戶資料的義務。"
+              ],
+              [
+                "責任",
+                "zé rèn",
+                "責任",
+                "每個人都應承擔自己的責任。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "12月28日人工智能法草案進入哪個階段？",
+                "options": [
+                  "首次審議",
+                  "正式生效",
+                  "取消討論"
+                ],
+                "answer": 0,
+                "why": "草案首次提交人大常委會審議。"
+              },
+              {
+                "q": "草案共有多少條？",
+                "options": [
+                  "6條",
+                  "28條",
+                  "81條"
+                ],
+                "answer": 2,
+                "why": "草案共6章81條。"
+              },
+              {
+                "q": "「監管」與下列哪個意思最接近？",
+                "options": [
+                  "無限制使用",
+                  "監督和管理",
+                  "停止所有研究"
+                ],
+                "answer": 1,
+                "why": "監管即係監督同管理。"
+              },
+              {
+                "q": "判斷：草案既涉及技術發展，也涉及安全風險。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "第二段同時講發展及安全。"
+              }
+            ],
+            "summary": "廣東話「依家仲審緊份草案，未正式生效㗎。」→ 普通話「目前仍在審議這份草案，法律尚未正式生效。」"
+          }
+        }
+      ]
     }
   ]
 }
