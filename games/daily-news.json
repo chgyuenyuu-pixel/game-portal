@@ -2194,6 +2194,441 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "stories": [
+        {
+          "source": "Hong Kong Census and Statistics Department",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800307.htm",
+          "published": "2026-12-28",
+          "en": {
+            "title": "Hong Kong's goods exports grow by 43.3%",
+            "paragraphs": [
+              "Hong Kong released its November trade figures on December 28. In November, the city exported goods worth HK$672.1 billion, up 43.3% compared with the same month last year. Imports rose by 36.9% to HK$708.5 billion. Hong Kong therefore recorded a goods trade deficit of HK$36.4 billion.",
+              "The government said that strong demand for electronic products connected with artificial intelligence helped drive export growth. However, the growth rate was lower than in October, when exports rose by 65.6% year on year. The government expects AI demand to continue supporting trade, but growth may slow as the figures from earlier periods become harder to beat. These statistics measure the value of goods, not the number of products sold or the wages of workers."
+            ],
+            "vocabulary": [
+              [
+                "trade figures",
+                "n. phr.",
+                "貿易數據",
+                "The trade figures came out on Monday."
+              ],
+              [
+                "export",
+                "v./n.",
+                "出口；出口貨品",
+                "The factory exports computers."
+              ],
+              [
+                "import",
+                "v./n.",
+                "入口；入口貨品",
+                "Hong Kong imports food from many places."
+              ],
+              [
+                "worth",
+                "adj.",
+                "價值達",
+                "The machine is worth HK$5,000."
+              ],
+              [
+                "deficit",
+                "n.",
+                "逆差；赤字",
+                "A trade deficit means imports are worth more than exports."
+              ],
+              [
+                "demand",
+                "n.",
+                "需求",
+                "Demand for air conditioners rises in summer."
+              ],
+              [
+                "drive",
+                "v.",
+                "推動",
+                "New technology can drive growth."
+              ],
+              [
+                "growth rate",
+                "n. phr.",
+                "增長率",
+                "The growth rate fell this month."
+              ],
+              [
+                "year on year",
+                "adv. phr.",
+                "按年；同上年同期比較",
+                "Sales rose by 5% year on year."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What was the main news about Hong Kong?",
+                "options": [
+                  "Goods exports increased strongly.",
+                  "All workers earned 43.3% more.",
+                  "Imports stopped growing."
+                ],
+                "answer": 0,
+                "why": "文章講香港11月商品出口貨值大增43.3%。"
+              },
+              {
+                "q": "How much was the November goods trade deficit?",
+                "options": [
+                  "HK$672.1 billion",
+                  "HK$36.4 billion",
+                  "HK$708.5 billion"
+                ],
+                "answer": 1,
+                "why": "入口貨值708.5減出口貨值672.1，得36.4 billion。"
+              },
+              {
+                "q": "What does 'demand' mean in this story?",
+                "options": [
+                  "A type of tax",
+                  "A government's office",
+                  "People or businesses wanting products"
+                ],
+                "answer": 2,
+                "why": "Demand 係對產品嘅需求。"
+              },
+              {
+                "q": "True or false: November's year-on-year export growth rate was higher than October's.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "11月43.3%低過10月65.6%。"
+              }
+            ],
+            "summary": "香港11月出口貨值按年升43.3%、入口升36.9%；AI電子產品需求係主要推動力之一。出口增長率放慢，亦唔等於每個工人加人工43.3%。"
+          },
+          "zh": {
+            "title": "香港十一月商品出口貨值增長43.3%",
+            "paragraphs": [
+              "香港政府於12月28日公布十一月的商品貿易數據。十一月的出口貨值達6,721億港元，較去年同期增加43.3%；進口貨值達7,085億港元，增長36.9%。由於進口貨值高於出口貨值，當月出現364億港元的商品貿易逆差。",
+              "政府指出，人工智能相關電子產品的需求旺盛，是帶動出口增長的重要因素。不過，十一月的出口增幅低於十月的65.6%。政府預計，人工智能的需求將繼續支持貿易，但隨着比較基數提高，增速可能放緩。這些數據反映的是商品貨值，並不代表商品數量或工人工資的變化。"
+            ],
+            "vocabulary": [
+              [
+                "公布",
+                "gōngbù",
+                "公佈",
+                "政府今天公布了最新數據。"
+              ],
+              [
+                "貨值",
+                "huòzhí",
+                "貨品嘅價值",
+                "這批貨物的貨值很高。"
+              ],
+              [
+                "同期",
+                "tóngqī",
+                "同一時期",
+                "銷售額比去年同期增加。"
+              ],
+              [
+                "進口",
+                "jìnkǒu",
+                "入口",
+                "這家商店進口水果。"
+              ],
+              [
+                "逆差",
+                "nìchā",
+                "逆差",
+                "進口貨值高於出口貨值時，就會出現貿易逆差。"
+              ],
+              [
+                "旺盛",
+                "wàngshèng",
+                "需求好強；旺",
+                "夏天對冷氣設備的需求旺盛。"
+              ],
+              [
+                "帶動",
+                "dàidòng",
+                "帶動；推動",
+                "旅遊業帶動了餐飲消費。"
+              ],
+              [
+                "基數",
+                "jīshù",
+                "比較基數",
+                "去年的基數較高。"
+              ],
+              [
+                "放緩",
+                "fànghuǎn",
+                "放慢",
+                "經濟增長速度有所放緩。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "十一月香港出口貨值有甚麼變化？",
+                "options": [
+                  "減少43.3%",
+                  "增加36.9%",
+                  "增加43.3%"
+                ],
+                "answer": 2,
+                "why": "第一段指出出口貨值較上年同期增43.3%。"
+              },
+              {
+                "q": "為甚麼當月出現商品貿易逆差？",
+                "options": [
+                  "進口貨值高於出口貨值",
+                  "出口貨值高於進口貨值",
+                  "沒有任何進口商品"
+                ],
+                "answer": 0,
+                "why": "進口貨值7,085億元，高於出口貨值6,721億元。"
+              },
+              {
+                "q": "「放緩」的意思是甚麼？",
+                "options": [
+                  "完全停止",
+                  "速度變慢",
+                  "速度加快"
+                ],
+                "answer": 1,
+                "why": "放緩即係增速下降，唔一定代表負增長。"
+              },
+              {
+                "q": "判斷：商品出口貨值增長就等於工人工資以同一比例增長。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "文章最後講明兩者唔係同一個統計指標。"
+              }
+            ],
+            "summary": "廣東話「出口貨值升咗好多，但增長冇上個月咁快」→普通話「出口貨值大幅增加，但增速較上月放緩」。注意貨值同人工係兩個唔同指標。"
+          }
+        },
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+          "published": "2026-12-28",
+          "en": {
+            "title": "Chinese banks prepare for new cybersecurity risks",
+            "paragraphs": [
+              "Reuters reported on December 28 that three large Chinese state-owned banks plan to spend around 10% to 15% more on cybersecurity in 2027, according to people familiar with the plans. The money would help improve computer systems and protect financial data. The banks had not immediately commented on the report.",
+              "AI can help businesses work faster, but it can also help criminals find weaknesses in computer systems. Banks are considering stronger encryption and stricter identity checks. Encryption makes information unreadable to people who do not have the right key. These measures aim to keep customer information safe. The reported plans show why modern banks have to think about both the benefits and the risks of new technology."
+            ],
+            "vocabulary": [
+              [
+                "state-owned",
+                "adj.",
+                "國有嘅",
+                "She works for a state-owned company."
+              ],
+              [
+                "cybersecurity",
+                "n.",
+                "網絡安全",
+                "Cybersecurity helps protect online services."
+              ],
+              [
+                "spend",
+                "v.",
+                "花費",
+                "The company spends money on safety."
+              ],
+              [
+                "financial data",
+                "n. phr.",
+                "金融數據",
+                "Banks must protect financial data."
+              ],
+              [
+                "weakness",
+                "n.",
+                "弱點",
+                "The team found a weakness in the system."
+              ],
+              [
+                "encryption",
+                "n.",
+                "加密",
+                "Encryption helps keep messages private."
+              ],
+              [
+                "identity check",
+                "n. phr.",
+                "身份核實",
+                "I completed an identity check at the bank."
+              ],
+              [
+                "measure",
+                "n.",
+                "措施",
+                "The school introduced a new safety measure."
+              ],
+              [
+                "benefit",
+                "n.",
+                "好處；益處",
+                "Online banking has many benefits."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "Why are the banks planning to spend more?",
+                "options": [
+                  "To build more shopping centres",
+                  "To improve cybersecurity",
+                  "To reduce the number of computers"
+                ],
+                "answer": 1,
+                "why": "文章指出額外開支用於改善系統及保護金融數據。"
+              },
+              {
+                "q": "By about how much do the three banks reportedly plan to increase cybersecurity spending?",
+                "options": [
+                  "10% to 15%",
+                  "1% to 2%",
+                  "100%"
+                ],
+                "answer": 0,
+                "why": "路透引述知情人士指計劃增加約10%至15%。"
+              },
+              {
+                "q": "What is the purpose of encryption?",
+                "options": [
+                  "To make data public",
+                  "To make computers heavier",
+                  "To protect information from unauthorised readers"
+                ],
+                "answer": 2,
+                "why": "加密令冇正確密匙嘅人難以讀取資料。"
+              },
+              {
+                "q": "True or false: The banks had already confirmed the report when Reuters published it.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "報道當時銀行未即時回應，係知情人士提供嘅消息。"
+              }
+            ],
+            "summary": "路透引述知情人士稱3間國有大銀行計劃2027年將網絡安全開支增加約10–15%，應付AI相關風險。報道當時銀行未即時回應，並非正式公布。"
+          },
+          "zh": {
+            "title": "中國大型銀行計劃加強網絡安全",
+            "paragraphs": [
+              "路透社12月28日引述知情人士的消息，報道三家中國大型國有銀行計劃在2027年把網絡安全開支增加約10%至15%，用於改善電腦系統及保護金融數據。截至報道發出時，相關銀行尚未作出即時回應。",
+              "人工智能可以提高企業的工作效率，但也可能被犯罪分子利用，以尋找電腦系統的漏洞。銀行正考慮加強加密技術和身分核驗。加密的作用是使沒有正確密鑰的人無法直接讀取資料。這些措施旨在保護客戶的個人和金融資訊，也說明銀行在使用新技術時，需要兼顧效率與安全。"
+            ],
+            "vocabulary": [
+              [
+                "引述",
+                "yǐnshù",
+                "引用別人講嘅說話或消息",
+                "記者引述了專家的意見。"
+              ],
+              [
+                "知情人士",
+                "zhīqíng rénshì",
+                "知道內情嘅人",
+                "報道引述了一位知情人士的消息。"
+              ],
+              [
+                "國有",
+                "guóyǒu",
+                "國有嘅",
+                "她在一家國有企業工作。"
+              ],
+              [
+                "開支",
+                "kāizhī",
+                "開支；支出",
+                "我們需要控制每月開支。"
+              ],
+              [
+                "效率",
+                "xiàolǜ",
+                "效率",
+                "新工具提高了工作效率。"
+              ],
+              [
+                "漏洞",
+                "lòudòng",
+                "漏洞；弱點",
+                "工程師修復了軟件漏洞。"
+              ],
+              [
+                "加密",
+                "jiāmì",
+                "加密",
+                "這個程式會加密個人資料。"
+              ],
+              [
+                "核驗",
+                "héyàn",
+                "核實；查驗",
+                "銀行需要核驗客戶的身分。"
+              ],
+              [
+                "兼顧",
+                "jiāngù",
+                "兩邊都照顧到",
+                "這項服務需要兼顧速度與安全。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "據報三家銀行計劃增加哪方面的開支？",
+                "options": [
+                  "餐飲",
+                  "網絡安全",
+                  "房屋租金"
+                ],
+                "answer": 1,
+                "why": "報道指額外開支係用喺網絡安全。"
+              },
+              {
+                "q": "據知情人士說，開支預計增加多少？",
+                "options": [
+                  "約10%至15%",
+                  "約30%至40%",
+                  "約1%至2%"
+                ],
+                "answer": 0,
+                "why": "第一段提供約10%至15%嘅數字。"
+              },
+              {
+                "q": "文中的「兼顧」是甚麼意思？",
+                "options": [
+                  "只重視效率",
+                  "完全放棄安全",
+                  "同時考慮不同方面"
+                ],
+                "answer": 2,
+                "why": "兼顧效率與安全係兩方面都要考慮。"
+              },
+              {
+                "q": "判斷：截至報道發出時，銀行已正式確認這些計劃。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "消息來自知情人士，相關銀行當時未即時回應。"
+              }
+            ],
+            "summary": "廣東話「AI可以幫手做快啲嘢，但銀行都要防黑客」→普通話「人工智能可以提高工作效率，但銀行也需要防範黑客攻擊」。"
+          }
+        }
+      ]
     }
   ]
 }
