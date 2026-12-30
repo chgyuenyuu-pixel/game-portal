@@ -2629,6 +2629,441 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "source": "Hong Kong Census and Statistics Department",
+          "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900378.htm",
+          "published": "2026-12-29",
+          "en": {
+            "title": "Hong Kong wages rise, but growth varies by industry",
+            "paragraphs": [
+              "New figures from Hong Kong show that the average wage rate across the industries surveyed rose by 3.3% in September compared with a year earlier. After taking rising consumer prices into account, the increase was 2%. Around 61% of companies reported higher wage rates, while 35% reported lower rates.",
+              "The survey also measures average payroll per worker, which includes overtime payments and extra bonuses not covered by the wage rate. In the third quarter, retail payroll per worker rose by 2.4% before adjusting for prices, compared with 4.2% in finance and insurance. After adjusting for prices, the increases were 0.7% and 2.5% respectively. These are industry averages, not the pay increases of every individual employee."
+            ],
+            "vocabulary": [
+              [
+                "wage rate",
+                "n. phr.",
+                "工資率；正常工時嘅工資水平",
+                "The wage rate increased this year."
+              ],
+              [
+                "survey",
+                "n./v.",
+                "調查",
+                "The survey covers many shops."
+              ],
+              [
+                "take into account",
+                "v. phr.",
+                "將某件事考慮在內",
+                "We need to take travel costs into account."
+              ],
+              [
+                "consumer prices",
+                "n. phr.",
+                "消費物價",
+                "Consumer prices rose last month."
+              ],
+              [
+                "payroll",
+                "n.",
+                "薪金總額；薪酬支出",
+                "The company's payroll includes bonuses."
+              ],
+              [
+                "overtime",
+                "n./adj.",
+                "超時工作；加班",
+                "She worked overtime on Friday."
+              ],
+              [
+                "bonus",
+                "n.",
+                "獎金；花紅",
+                "He received a year-end bonus."
+              ],
+              [
+                "adjust for",
+                "v. phr.",
+                "按某因素作出調整",
+                "Economists adjust for changes in prices."
+              ],
+              [
+                "respectively",
+                "adv.",
+                "分別；按次序",
+                "The two products cost $10 and $20 respectively."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What is the main idea of the article?",
+                "options": [
+                  "All workers received exactly the same pay rise.",
+                  "Wage levels rose on average, but the results differed.",
+                  "Hong Kong stopped measuring wages."
+                ],
+                "answer": 1,
+                "why": "整體工資率上升，但唔同行業同公司情況有差別。"
+              },
+              {
+                "q": "How many companies reported lower average wage rates?",
+                "options": [
+                  "2%",
+                  "61%",
+                  "35%"
+                ],
+                "answer": 2,
+                "why": "第一段指出35%公司嘅平均工資率下跌。"
+              },
+              {
+                "q": "What does payroll include that the wage rate does not?",
+                "options": [
+                  "Overtime payments and extra bonuses",
+                  "The number of customers",
+                  "The price of products"
+                ],
+                "answer": 0,
+                "why": "薪金總額計入加班費及非固定獎金等。"
+              },
+              {
+                "q": "True or false: The real increase in retail payroll per worker was higher than in finance and insurance.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "零售實質人均薪金總額升0.7%，金融及保險升2.5%。"
+              }
+            ],
+            "summary": "香港9月受訪行業平均工資率按年升3.3%，扣除物價後升2%。第三季零售人均薪金總額名義升2.4%、實質升0.7%；金融保險分別升4.2%、2.5%。注意：工資率同人均薪金總額係兩個唔同指標。"
+          },
+          "zh": {
+            "title": "香港工資上升，不同行業增幅有差異",
+            "paragraphs": [
+              "香港政府統計處12月29日公布數據。九月受調查行業的平均工資率較去年同期上升3.3%，扣除消費物價變動後，實質增長2%。約61%的公司錄得平均工資率上升，35%的公司則錄得下跌。",
+              "統計還包括人均薪金總額，涵蓋工資率未計入的加班費和非固定獎金等收入。第三季零售業人均薪金總額的名義增幅為2.4%，金融及保險業則為4.2%。扣除物價變動後，兩者的實質增幅分別為0.7%及2.5%。這些數字反映行業平均情況，不代表每位員工都獲得相同的加薪幅度。"
+            ],
+            "vocabulary": [
+              [
+                "工資率",
+                "gōngzīlǜ",
+                "正常工時嘅工資水平",
+                "這項調查比較不同職業的工資率。"
+              ],
+              [
+                "扣除",
+                "kòuchú",
+                "扣起；減去",
+                "扣除交通費後，剩下的錢不多。"
+              ],
+              [
+                "實質",
+                "shízhì",
+                "扣除物價變動後嘅實際水平",
+                "實質工資反映購買力的變化。"
+              ],
+              [
+                "錄得",
+                "lùdé",
+                "錄到；有某個結果",
+                "這個行業錄得增長。"
+              ],
+              [
+                "人均",
+                "rénjūn",
+                "平均每人",
+                "人均收入有所增加。"
+              ],
+              [
+                "涵蓋",
+                "hángài",
+                "包括",
+                "這個計劃涵蓋多個行業。"
+              ],
+              [
+                "加班費",
+                "jiābānfèi",
+                "超時工作補水；加班錢",
+                "公司向員工支付加班費。"
+              ],
+              [
+                "名義",
+                "míngyì",
+                "未扣除物價變動嘅名義水平",
+                "名義工資上升不一定代表購買力提升。"
+              ],
+              [
+                "幅度",
+                "fúdù",
+                "變化程度；幅度",
+                "物價上漲的幅度並不大。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "九月受調查行業平均工資率的名義增幅是多少？",
+                "options": [
+                  "2%",
+                  "3.3%",
+                  "35%"
+                ],
+                "answer": 1,
+                "why": "第一段指出名義工資率按年上升3.3%。"
+              },
+              {
+                "q": "第三季零售業人均薪金總額的實質增幅是多少？",
+                "options": [
+                  "0.7%",
+                  "2.4%",
+                  "4.2%"
+                ],
+                "answer": 0,
+                "why": "第二段指出扣除物價後零售業實質升0.7%。"
+              },
+              {
+                "q": "文中的「人均」是甚麼意思？",
+                "options": [
+                  "全部公司的總數",
+                  "個別老闆的收入",
+                  "平均每人"
+                ],
+                "answer": 2,
+                "why": "人均即係平均每人。"
+              },
+              {
+                "q": "判斷：行業平均數字表示每位員工的加薪幅度都相同。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "文章最後指出每位員工實際加薪可以唔同。"
+              }
+            ],
+            "summary": "廣東話「人工係升咗，但扣返物價之後升幾多？」→普通話「工資是上升了，但扣除物價變動後，實質增幅是多少？」"
+          }
+        },
+        {
+          "source": "China News Service (ECNS), citing CNSA",
+          "url": "https://www.ecns.cn/cns-wire/2026-12-29/detail-ihfpneat0560907.shtml",
+          "published": "2026-12-29",
+          "en": {
+            "title": "China sets a new space launch record",
+            "paragraphs": [
+              "China's national space agency announced on December 29 that the country had recorded 99 space launches in 2026, the highest number in its history. Of these, 66 were commercial launches. This means that two out of every three launches belonged to the commercial space sector.",
+              "Commercial space activities can support everyday services, such as satellite communications and weather information. They can also create opportunities for businesses. The head of the national space agency expects the number of launches to pass 100 in 2027. However, that number is a prediction for next year, not a result that has already been achieved. The latest announcement shows how the space sector is becoming an increasingly important part of business and technology."
+            ],
+            "vocabulary": [
+              [
+                "space agency",
+                "n. phr.",
+                "航天機構",
+                "The space agency released a new report."
+              ],
+              [
+                "launch",
+                "n./v.",
+                "發射",
+                "The satellite launch was successful."
+              ],
+              [
+                "record",
+                "n.",
+                "紀錄",
+                "The athlete set a new record."
+              ],
+              [
+                "commercial",
+                "adj.",
+                "商業嘅",
+                "The company offers commercial services."
+              ],
+              [
+                "sector",
+                "n.",
+                "行業；界別",
+                "The technology sector is growing."
+              ],
+              [
+                "satellite",
+                "n.",
+                "衛星",
+                "Satellites help us communicate."
+              ],
+              [
+                "opportunity",
+                "n.",
+                "機會",
+                "New technology can create job opportunities."
+              ],
+              [
+                "prediction",
+                "n.",
+                "預測",
+                "The prediction may change next month."
+              ],
+              [
+                "achieve",
+                "v.",
+                "達成",
+                "She worked hard to achieve her goal."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "How many space launches did China report for 2026?",
+                "options": [
+                  "66",
+                  "100",
+                  "99"
+                ],
+                "answer": 2,
+                "why": "中國國家航天局公布2026年達99次。"
+              },
+              {
+                "q": "What share of the launches were commercial?",
+                "options": [
+                  "Two-thirds",
+                  "One-half",
+                  "One-third"
+                ],
+                "answer": 0,
+                "why": "66除以99等於三分之二。"
+              },
+              {
+                "q": "What does 'commercial' mean in this article?",
+                "options": [
+                  "Related to cooking",
+                  "Related to business",
+                  "Related to school exams"
+                ],
+                "answer": 1,
+                "why": "Commercial 指商業性質嘅活動。"
+              },
+              {
+                "q": "True or false: More than 100 launches in 2027 is already an achieved result.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "超過100次係預計，未係實際完成數字。"
+              }
+            ],
+            "summary": "中國國家航天局12月29日公布2026年航天發射達99次，其中66次屬商業發射。預計2027年超過100次，但仍係預測。"
+          },
+          "zh": {
+            "title": "中國航天發射次數創下新紀錄",
+            "paragraphs": [
+              "中國國家航天局12月29日公布，2026年的航天發射次數達到99次，創下歷史新高。其中66次屬於商業發射，佔總數的三分之二。",
+              "商業航天活動有助於提供衛星通訊及氣象資訊等日常服務，也能為企業創造新的商業機會。國家航天局局長預計，2027年的發射次數將超過100次。不過，這只是一項對來年的預測，並非已經實現的成果。這次公布的數字顯示，航天產業在商業和科技領域正變得越來越重要。"
+            ],
+            "vocabulary": [
+              [
+                "航天",
+                "hángtiān",
+                "航天",
+                "航天科技可以服務日常生活。"
+              ],
+              [
+                "發射",
+                "fāshè",
+                "發射",
+                "新聞報道了衛星發射的情況。"
+              ],
+              [
+                "創下",
+                "chuàngxià",
+                "創下",
+                "這位運動員創下新的紀錄。"
+              ],
+              [
+                "佔",
+                "zhàn",
+                "佔；佔比",
+                "本地客戶佔總數的一半。"
+              ],
+              [
+                "衛星",
+                "wèixīng",
+                "衛星",
+                "衛星可以提供通訊服務。"
+              ],
+              [
+                "氣象",
+                "qìxiàng",
+                "氣象；天氣狀況",
+                "我們每天都會查看氣象資訊。"
+              ],
+              [
+                "預計",
+                "yùjì",
+                "預計；估計",
+                "公司預計明年的需求會增加。"
+              ],
+              [
+                "成果",
+                "chéngguǒ",
+                "成果",
+                "我們希望看到研究成果。"
+              ],
+              [
+                "領域",
+                "lǐngyù",
+                "範疇；領域",
+                "她對科技領域很感興趣。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "2026年中國公布的航天發射次數是多少？",
+                "options": [
+                  "99次",
+                  "66次",
+                  "100次"
+                ],
+                "answer": 0,
+                "why": "第一段指出99次，創歷史新高。"
+              },
+              {
+                "q": "商業發射佔總數多少？",
+                "options": [
+                  "三分之一",
+                  "一半",
+                  "三分之二"
+                ],
+                "answer": 2,
+                "why": "66次佔99次嘅三分之二。"
+              },
+              {
+                "q": "文中的「領域」是甚麼意思？",
+                "options": [
+                  "一個人的姓名",
+                  "某個範圍或行業",
+                  "一種交通工具"
+                ],
+                "answer": 1,
+                "why": "領域係指某種活動或知識嘅範疇。"
+              },
+              {
+                "q": "判斷：2027年超過100次的發射數目已經實現。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "目前係對2027年嘅預測，未實現。"
+              }
+            ],
+            "summary": "廣東話「今年升到99次，出年估計仲多」→普通話「今年達到99次，預計明年還會增加」。"
+          }
+        }
+      ]
     }
   ]
 }
