@@ -3064,6 +3064,441 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "stories": [
+        {
+          "source": "Hong Kong Government",
+          "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000213.htm",
+          "published": "2026-12-30",
+          "en": {
+            "title": "Hong Kong prepares a new visa for short-term training",
+            "paragraphs": [
+              "On December 30, Hong Kong announced details of a new visa category for people from outside the city to attend approved full-time training courses. The government expects to start announcing eligible courses and accepting visa applications in the first three months of 2027. Its aim is to develop Hong Kong as a regional centre for training.",
+              "Applicants must be at least 18 years old and meet immigration requirements, including being able to cover their expenses. A stay will normally last no more than 12 months, depending on the course. Trainees cannot bring dependants under this visa or take other jobs. Approved internships that form part of their courses are an exception. Anyone who wants to work in Hong Kong after the course must apply under another suitable immigration arrangement."
+            ],
+            "vocabulary": [
+              [
+                "visa category",
+                "n. phr.",
+                "簽證類別",
+                "There are different visa categories for visitors."
+              ],
+              [
+                "full-time",
+                "adj./adv.",
+                "全日制；全職",
+                "She attends a full-time course."
+              ],
+              [
+                "approve",
+                "v.",
+                "批准；認可",
+                "The department approved the plan."
+              ],
+              [
+                "regional",
+                "adj.",
+                "區域性嘅",
+                "The city is a regional business centre."
+              ],
+              [
+                "requirement",
+                "n.",
+                "要求；條件",
+                "Please check the entry requirements."
+              ],
+              [
+                "cover expenses",
+                "v. phr.",
+                "支付開支",
+                "He saved enough to cover his expenses."
+              ],
+              [
+                "dependant",
+                "n.",
+                "受養人",
+                "Some visas allow people to bring dependants."
+              ],
+              [
+                "internship",
+                "n.",
+                "實習",
+                "She completed an internship last summer."
+              ],
+              [
+                "exception",
+                "n.",
+                "例外",
+                "There is one exception to this rule."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What is the main purpose of the new visa?",
+                "options": [
+                  "To support Hong Kong as a training centre",
+                  "To give every visitor a permanent job",
+                  "To replace all existing visas"
+                ],
+                "answer": 0,
+                "why": "文章第一段講明係為咗發展香港成為區域培訓中心。"
+              },
+              {
+                "q": "What is the minimum age for applicants?",
+                "options": [
+                  "16",
+                  "18",
+                  "21"
+                ],
+                "answer": 1,
+                "why": "申請人須年滿18歲。"
+              },
+              {
+                "q": "Which activity may be allowed under the training visa?",
+                "options": [
+                  "Taking any unrelated paid job",
+                  "Opening any business",
+                  "An approved internship that is part of the course"
+                ],
+                "answer": 2,
+                "why": "經批准、屬指定課程一部分嘅實習係例外。"
+              },
+              {
+                "q": "True or false: Trainees automatically gain the right to work in Hong Kong after finishing the course.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "完成課程後若想留港工作，須另行申請合適入境安排。"
+              }
+            ],
+            "summary": "香港公布指定培訓簽證詳情，預計2027年首季開始公布課程及接受申請。非本地學員須18歲或以上，通常最多留港12個月，除獲准課程實習外不得做其他工作；完成課程唔等於自動獲工作資格。"
+          },
+          "zh": {
+            "title": "香港將推出短期培訓簽證",
+            "paragraphs": [
+              "香港特區政府12月30日公布「指定培訓計劃」簽證的實施方案，讓非本地人士來港參加經認可的全日制培訓課程。政府預計在2027年第一季度開始公布合資格的課程，並接受簽證申請，以推動香港發展成為區域培訓中心。",
+              "申請人須年滿18歲，並符合一般入境要求，包括具備支付在港開支的能力。學員的逗留期限視課程長度而定，通常不超過12個月。他們不能憑此簽證攜帶受養人來港，也不能從事其他工作，但經批准、屬於課程一部分的實習除外。學員完成課程後如有意留港工作，必須另行申請合適的入境安排。"
+            ],
+            "vocabulary": [
+              [
+                "實施",
+                "shíshī",
+                "實行；推行",
+                "政府明年將實施新政策。"
+              ],
+              [
+                "認可",
+                "rènkě",
+                "獲得承認或批准",
+                "這項課程已獲認可。"
+              ],
+              [
+                "全日制",
+                "quánrìzhì",
+                "全日制",
+                "他正在修讀全日制課程。"
+              ],
+              [
+                "季度",
+                "jìdù",
+                "季度；三個月",
+                "公司公布了第一季度的業績。"
+              ],
+              [
+                "具備",
+                "jùbèi",
+                "有；具備",
+                "申請人須具備相關能力。"
+              ],
+              [
+                "期限",
+                "qīxiàn",
+                "限期；期限",
+                "請注意申請期限。"
+              ],
+              [
+                "攜帶",
+                "xiédài",
+                "帶埋",
+                "乘客可攜帶小型行李。"
+              ],
+              [
+                "從事",
+                "cóngshì",
+                "做某種工作",
+                "她從事教育工作。"
+              ],
+              [
+                "另行",
+                "lìngxíng",
+                "另外再做",
+                "詳細安排將另行通知。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "新簽證主要為了達成甚麼目標？",
+                "options": [
+                  "提供永久工作",
+                  "發展區域培訓中心",
+                  "取消現有簽證"
+                ],
+                "answer": 1,
+                "why": "第一段交代發展香港為區域培訓中心。"
+              },
+              {
+                "q": "學員的逗留期限通常不超過多久？",
+                "options": [
+                  "12個月",
+                  "三年",
+                  "六年"
+                ],
+                "answer": 0,
+                "why": "一般不超過12個月，按課程長度而定。"
+              },
+              {
+                "q": "文中的「從事」是甚麼意思？",
+                "options": [
+                  "停止一切活動",
+                  "攜帶物品",
+                  "進行某種工作或活動"
+                ],
+                "answer": 2,
+                "why": "從事工作即係做嗰種工作。"
+              },
+              {
+                "q": "判斷：完成指定培訓課程後可以自動留港工作。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "課程完成後若想工作，必須另行申請合適入境安排。"
+              }
+            ],
+            "summary": "廣東話「讀完個課程想留喺香港做嘢，就要再申請」→普通話「完成課程後如想留港工作，就需要另行申請」。"
+          }
+        },
+        {
+          "source": "National Bureau of Statistics of China",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+          "published": "2026-12-31",
+          "en": {
+            "title": "China's factory activity remains below the growth line",
+            "paragraphs": [
+              "China released its December purchasing managers' index, known as the PMI, on December 31. The manufacturing PMI reached 49.5, slightly higher than November's figure of 49.4. However, it stayed below 50 for the third month in a row. In this survey, a reading above 50 points to expansion, while a reading below 50 indicates contraction.",
+              "The numbers show a mixed picture. The production index stood at 51.2, suggesting factory production increased. But the new orders index was 49.3, indicating that demand remained weak. Outside manufacturing, the index of business activity rose to 50.0. These figures help economists understand changes in economic activity from one month to the next. They are survey indicators, not the percentage change in the country's total factory output."
+            ],
+            "vocabulary": [
+              [
+                "purchasing manager",
+                "n. phr.",
+                "採購經理",
+                "A purchasing manager orders materials for a factory."
+              ],
+              [
+                "manufacturing",
+                "n.",
+                "製造業",
+                "Manufacturing is important to the local economy."
+              ],
+              [
+                "reading",
+                "n.",
+                "讀數；指數數值",
+                "The latest reading is lower than expected."
+              ],
+              [
+                "in a row",
+                "adv. phr.",
+                "連續",
+                "It rained for three days in a row."
+              ],
+              [
+                "expansion",
+                "n.",
+                "擴張",
+                "The company plans an expansion."
+              ],
+              [
+                "contraction",
+                "n.",
+                "收縮",
+                "The report shows a contraction in activity."
+              ],
+              [
+                "production",
+                "n.",
+                "生產",
+                "Production rose in December."
+              ],
+              [
+                "order",
+                "n.",
+                "訂單",
+                "The company received ten new orders."
+              ],
+              [
+                "indicator",
+                "n.",
+                "指標",
+                "This indicator helps measure business activity."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What was December's manufacturing PMI?",
+                "options": [
+                  "50.0",
+                  "51.2",
+                  "49.5"
+                ],
+                "answer": 2,
+                "why": "第一段指出12月製造業PMI為49.5。"
+              },
+              {
+                "q": "What does a PMI reading below 50 indicate?",
+                "options": [
+                  "A contraction in activity",
+                  "An expansion in activity",
+                  "No possible change"
+                ],
+                "answer": 0,
+                "why": "低於50代表相對上個月嘅活動收縮。"
+              },
+              {
+                "q": "Which index was above 50 in December?",
+                "options": [
+                  "New orders",
+                  "Production",
+                  "The overall manufacturing PMI"
+                ],
+                "answer": 1,
+                "why": "生產指數51.2，高於50；新訂單49.3同製造業49.5低於50。"
+              },
+              {
+                "q": "True or false: A manufacturing PMI of 49.5 means total factory output fell by 49.5%.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "PMI係調查指標，唔係工廠總產出百分比變化。"
+              }
+            ],
+            "summary": "中國12月製造業PMI由49.4微升至49.5，但仍連續三個月低於50。生產指數51.2、新訂單49.3，反映生產擴張但需求仍偏弱。PMI唔係GDP增長率或產量跌幅。"
+          },
+          "zh": {
+            "title": "中國製造業景氣指數仍低於榮枯線",
+            "paragraphs": [
+              "中國國家統計局12月31日公布十二月採購經理指數（PMI）。製造業PMI為49.5，比十一月的49.4略有回升，但已連續三個月低於50。在這項調查中，指數高於50代表相關活動擴張，低於50則代表收縮，50是榮枯分界線。",
+              "各項數據反映的情況並不一致。十二月生產指數為51.2，顯示工廠生產有所增加，但新訂單指數只有49.3，反映需求仍然偏弱。非製造業商務活動指數則回升至50.0。這些指標有助於經濟學家觀察經濟活動每個月的變化，但不能直接視為工廠總產量的百分比變動。"
+            ],
+            "vocabulary": [
+              [
+                "採購",
+                "cǎigòu",
+                "採購；入貨",
+                "這家企業負責採購原材料。"
+              ],
+              [
+                "景氣",
+                "jǐngqì",
+                "經濟或行業活動情況",
+                "這份報告反映行業景氣情況。"
+              ],
+              [
+                "略有回升",
+                "lüèyǒu huíshēng",
+                "輕微回升",
+                "本月需求略有回升。"
+              ],
+              [
+                "連續",
+                "liánxù",
+                "連續",
+                "這家店連續營業三天。"
+              ],
+              [
+                "擴張",
+                "kuòzhāng",
+                "擴張",
+                "企業正在考慮業務擴張。"
+              ],
+              [
+                "收縮",
+                "shōusuō",
+                "收縮；縮減",
+                "這個行業的活動有所收縮。"
+              ],
+              [
+                "榮枯線",
+                "róngkūxiàn",
+                "擴張同收縮嘅分界線",
+                "PMI的榮枯線是50。"
+              ],
+              [
+                "訂單",
+                "dìngdān",
+                "訂單",
+                "工廠接到了新的訂單。"
+              ],
+              [
+                "指標",
+                "zhǐbiāo",
+                "指標",
+                "這項指標有助於了解市場。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "十二月製造業PMI是多少？",
+                "options": [
+                  "49.5",
+                  "50.0",
+                  "51.2"
+                ],
+                "answer": 0,
+                "why": "第一段指出12月49.5。"
+              },
+              {
+                "q": "哪項指數顯示工廠生產有所增加？",
+                "options": [
+                  "新訂單指數49.3",
+                  "生產指數51.2",
+                  "製造業PMI49.5"
+                ],
+                "answer": 1,
+                "why": "生產指數高於50，反映生產擴張。"
+              },
+              {
+                "q": "「榮枯線」在本文中的意思是甚麼？",
+                "options": [
+                  "股票價格",
+                  "工廠數目",
+                  "擴張與收縮的分界"
+                ],
+                "answer": 2,
+                "why": "50係擴張與收縮嘅界線。"
+              },
+              {
+                "q": "判斷：PMI為49.5表示工廠總產量下跌49.5%。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "PMI係調查指標，唔係總產量升跌百分比。"
+              }
+            ],
+            "summary": "廣東話「生產多咗，但新訂單仲係唔夠旺」→普通話「生產有所增加，但新訂單需求仍然偏弱」。"
+          }
+        }
+      ]
     }
   ]
 }
