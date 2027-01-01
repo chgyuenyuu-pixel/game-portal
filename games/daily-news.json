@@ -3499,6 +3499,441 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "source": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883621-20270101.htm?archive_date=2027-01-01",
+          "published": "2027-01-01",
+          "en": {
+            "title": "Hundreds of thousands watch Hong Kong's New Year fireworks",
+            "paragraphs": [
+              "Hong Kong celebrated the start of 2027 with a huge fireworks show over Victoria Harbour. For the first time, the New Year display lasted 15 minutes. More than 50,000 fireworks lit up the sky. Police estimated that around 456,000 spectators gathered along the two sides of the harbour.",
+              "Some visitors from the Chinese mainland told RTHK that they had never watched Hong Kong's fireworks in person before. They enjoyed the lively atmosphere and wanted to share videos with their families. The show returned after the previous year's countdown fireworks were called off following the Wang Fuk Court fire in Tai Po. For many spectators, the event was a chance to welcome a new year together and make new memories."
+            ],
+            "vocabulary": [
+              [
+                "celebrate",
+                "v.",
+                "慶祝",
+                "We celebrate the New Year together."
+              ],
+              [
+                "fireworks display",
+                "n. phr.",
+                "煙花匯演",
+                "The fireworks display lasted ten minutes."
+              ],
+              [
+                "light up",
+                "v. phr.",
+                "照亮；亮起",
+                "The lights lit up the building."
+              ],
+              [
+                "estimate",
+                "v./n.",
+                "估計",
+                "Police estimated the size of the crowd."
+              ],
+              [
+                "spectator",
+                "n.",
+                "觀眾",
+                "Spectators watched the concert."
+              ],
+              [
+                "gather",
+                "v.",
+                "聚集",
+                "People gathered outside the station."
+              ],
+              [
+                "in person",
+                "adv. phr.",
+                "親身；親自",
+                "I want to see the show in person."
+              ],
+              [
+                "atmosphere",
+                "n.",
+                "氣氛",
+                "The market has a lively atmosphere."
+              ],
+              [
+                "call off",
+                "v. phr.",
+                "取消",
+                "The event was called off because of rain."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "How long did Hong Kong's fireworks show last?",
+                "options": [
+                  "15 minutes",
+                  "Five minutes",
+                  "One hour"
+                ],
+                "answer": 0,
+                "why": "今年跨年煙花匯演首次延長至15分鐘。"
+              },
+              {
+                "q": "How many spectators did police estimate were there?",
+                "options": [
+                  "50,000",
+                  "456,000",
+                  "15,000"
+                ],
+                "answer": 1,
+                "why": "警方估計維港兩岸約45.6萬人觀看。"
+              },
+              {
+                "q": "What does 'in person' mean?",
+                "options": [
+                  "Through a video",
+                  "In a newspaper",
+                  "Being physically at the event"
+                ],
+                "answer": 2,
+                "why": "In person 指親身到場，唔係淨係上網睇。"
+              },
+              {
+                "q": "True or false: Every spectator was a visitor from the mainland.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "文章只提到部分受訪旅客，警方數字係兩岸整體觀眾估算，唔代表全部都係內地旅客。"
+              }
+            ],
+            "summary": "2027年跨年煙花歷時15分鐘，逾五萬枚煙花照亮維港，警方估計兩岸約45.6萬觀眾。部分內地旅客首次親身欣賞；總人數並非旅客人次。"
+          },
+          "zh": {
+            "title": "香港跨年煙花吸引約45.6萬名觀眾",
+            "paragraphs": [
+              "香港以維多利亞港的大型煙花匯演迎接2027年。今年的跨年煙花首次延長至15分鐘，超過五萬枚煙花照亮夜空。警方估計，維港兩岸約有45.6萬名觀眾到場欣賞。",
+              "部分接受香港電台訪問的內地遊客表示，這是他們第一次親臨香港觀看跨年煙花。他們感受到現場熱鬧的氣氛，希望把拍攝的影片分享給家人。去年因大埔宏福苑火災而取消的跨年煙花，今年重新舉辦。對不少觀眾來說，這場活動讓他們共同迎接新年，留下新的回憶。"
+            ],
+            "vocabulary": [
+              [
+                "迎接",
+                "yíngjiē",
+                "迎接",
+                "大家一起迎接新年。"
+              ],
+              [
+                "匯演",
+                "huìyǎn",
+                "大型表演",
+                "公園今晚舉辦音樂匯演。"
+              ],
+              [
+                "延長",
+                "yáncháng",
+                "延長",
+                "商店延長了營業時間。"
+              ],
+              [
+                "照亮",
+                "zhàoliàng",
+                "照光；照亮",
+                "燈光照亮了整條街道。"
+              ],
+              [
+                "估計",
+                "gūjì",
+                "估計",
+                "警方估計有許多人到場。"
+              ],
+              [
+                "觀眾",
+                "guānzhòng",
+                "觀眾",
+                "觀眾為表演者鼓掌。"
+              ],
+              [
+                "親臨",
+                "qīnlín",
+                "親身去到",
+                "不少遊客親臨現場觀看表演。"
+              ],
+              [
+                "氣氛",
+                "qìfēn",
+                "氣氛",
+                "節日氣氛十分熱鬧。"
+              ],
+              [
+                "舉辦",
+                "jǔbàn",
+                "舉辦",
+                "學校將舉辦藝術節。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "警方估計有多少人觀看今次跨年煙花？",
+                "options": [
+                  "五萬人",
+                  "約45.6萬人",
+                  "約十五萬人"
+                ],
+                "answer": 1,
+                "why": "第一段指出警方估計約45.6萬人到場。"
+              },
+              {
+                "q": "今年的跨年煙花持續多久？",
+                "options": [
+                  "15分鐘",
+                  "5分鐘",
+                  "60分鐘"
+                ],
+                "answer": 0,
+                "why": "文章指出首次延長至15分鐘。"
+              },
+              {
+                "q": "「親臨」的意思是甚麼？",
+                "options": [
+                  "透過電視觀看",
+                  "由其他人代替",
+                  "本人親自到達現場"
+                ],
+                "answer": 2,
+                "why": "親臨即係親身到場。"
+              },
+              {
+                "q": "判斷：文中提及的45.6萬是警方對維港兩岸整體觀眾人數的估計。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "呢個係警方估算嘅整體觀眾數字，唔係淨計遊客。"
+              }
+            ],
+            "summary": "廣東話「成四十五萬幾人去睇煙花」→普通話「共有約四十五萬六千名觀眾到場觀看煙花」。"
+          }
+        },
+        {
+          "source": "Reuters (confirmed by South Korea's Trade Ministry)",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+          "published": "2027-01-01",
+          "en": {
+            "title": "AI chips help South Korea set an export record",
+            "paragraphs": [
+              "South Korea's trade ministry released its latest figures on January 1. In December, the country sold US$141.3 billion worth of goods overseas, a rise of 103.3% compared with December 2025. For the whole of 2026, exports reached about US$1.19 trillion, up 68.2% from the previous year.",
+              "A major reason was the demand for semiconductors. In December, chip exports increased by 258.5%, reaching US$74.45 billion. Artificial intelligence requires powerful computers, many of which use advanced chips. When businesses invest in AI infrastructure, the companies supplying these parts can benefit. The trade ministry expects South Korea to rank fourth in world exports in 2026. This is a projection, and export growth does not mean that every industry or worker receives the same benefits."
+            ],
+            "vocabulary": [
+              [
+                "overseas",
+                "adv./adj.",
+                "海外；海外嘅",
+                "The company sells products overseas."
+              ],
+              [
+                "double",
+                "v.",
+                "增至兩倍",
+                "Sales doubled last year."
+              ],
+              [
+                "trillion",
+                "n./num.",
+                "萬億；兆",
+                "One trillion equals one thousand billion."
+              ],
+              [
+                "semiconductor",
+                "n.",
+                "半導體",
+                "Semiconductors are used in many devices."
+              ],
+              [
+                "advanced",
+                "adj.",
+                "先進嘅",
+                "The factory uses advanced technology."
+              ],
+              [
+                "invest",
+                "v.",
+                "投資",
+                "Many companies invest in new equipment."
+              ],
+              [
+                "infrastructure",
+                "n.",
+                "基礎設施",
+                "The city is improving its infrastructure."
+              ],
+              [
+                "supplier",
+                "n.",
+                "供應商",
+                "The shop has a new supplier."
+              ],
+              [
+                "projection",
+                "n.",
+                "預測；推算",
+                "A projection is not a final result."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "How much did South Korea export in December 2026?",
+                "options": [
+                  "US$74.45 billion",
+                  "US$1.19 trillion",
+                  "US$141.3 billion"
+                ],
+                "answer": 2,
+                "why": "12月出口貨值為1,413億美元，即US$141.3 billion。"
+              },
+              {
+                "q": "What helped drive the record export performance?",
+                "options": [
+                  "Demand for semiconductors",
+                  "Lower demand for computers",
+                  "A fall in all chip sales"
+                ],
+                "answer": 0,
+                "why": "AI相關設備嘅半導體需求係主要推動力。"
+              },
+              {
+                "q": "What does 'projection' mean?",
+                "options": [
+                  "A guaranteed final result",
+                  "A prediction based on available information",
+                  "A type of computer chip"
+                ],
+                "answer": 1,
+                "why": "Projection 係根據現有資料推算，唔係最終確定結果。"
+              },
+              {
+                "q": "True or false: A 68.2% rise in yearly export value means every worker's salary rose by 68.2%.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "出口貨值同個別員工人工係唔同指標。"
+              }
+            ],
+            "summary": "韓國2026年出口約1.19萬億美元、按年升68.2%；12月出口升103.3%，晶片出口升258.5%。政府估計全年出口全球排第四，唔係已確認最終排名。"
+          },
+          "zh": {
+            "title": "人工智能晶片需求帶動韓國出口創新高",
+            "paragraphs": [
+              "韓國產業通商部1月1日公布最新數據。2026年十二月的出口貨值達1,413億美元，較2025年同期增長103.3%；2026年全年的出口貨值約為1.19萬億美元，按年增長68.2%。",
+              "半導體需求是推動出口增長的重要因素之一。十二月晶片出口貨值達744.5億美元，增長258.5%。人工智能需要高性能電腦，而這些設備往往使用先進晶片。企業投資人工智能基礎設施時，相關零部件供應商可以從中受益。韓國產業通商部預計，韓國2026年全年出口額將位居全球第四，但這仍是推算結果。出口增長也不代表每個行業及每位員工都能獲得同等收益。"
+            ],
+            "vocabulary": [
+              [
+                "出口額",
+                "chūkǒu'é",
+                "出口貨值；出口額",
+                "去年的出口額有所增加。"
+              ],
+              [
+                "萬億",
+                "wànyì",
+                "萬億",
+                "出口額首次突破一萬億美元。"
+              ],
+              [
+                "半導體",
+                "bàndǎotǐ",
+                "半導體",
+                "半導體廣泛用於電子產品。"
+              ],
+              [
+                "晶片",
+                "jīngpiàn",
+                "晶片；內地亦常叫芯片",
+                "這部電腦使用了新款晶片。"
+              ],
+              [
+                "高性能",
+                "gāoxìngnéng",
+                "高效能",
+                "研究人員需要高性能電腦。"
+              ],
+              [
+                "零部件",
+                "língbùjiàn",
+                "零件；部件",
+                "工廠向供應商訂購零部件。"
+              ],
+              [
+                "受益",
+                "shòuyì",
+                "受惠；得益",
+                "企業可以從新技術中受益。"
+              ],
+              [
+                "位居",
+                "wèijū",
+                "處於某個排名",
+                "這家公司的銷售額位居行業前列。"
+              ],
+              [
+                "推算",
+                "tuīsuàn",
+                "推算；估計",
+                "專家根據現有數據推算結果。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "韓國2026年全年出口貨值的增幅是多少？",
+                "options": [
+                  "68.2%",
+                  "103.3%",
+                  "258.5%"
+                ],
+                "answer": 0,
+                "why": "全年出口貨值升68.2%，另外兩個百分比分別係12月整體出口及晶片出口增幅。"
+              },
+              {
+                "q": "哪個因素推動韓國出口增長？",
+                "options": [
+                  "人工智能設備需求下降",
+                  "半導體需求強勁",
+                  "所有工廠停止生產"
+                ],
+                "answer": 1,
+                "why": "第二段指出半導體需求為主要因素之一。"
+              },
+              {
+                "q": "文中的「受益」是甚麼意思？",
+                "options": [
+                  "失去機會",
+                  "停止工作",
+                  "獲得好處"
+                ],
+                "answer": 2,
+                "why": "受益即係得到好處、受惠。"
+              },
+              {
+                "q": "判斷：韓國2026年出口全球第四是政府的推算，並非已確認的最終排名。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "原文表明係政府預計，未係最終排名。"
+              }
+            ],
+            "summary": "廣東話「AI晶片需求好勁，供應商有着數」→普通話「人工智能晶片需求旺盛，相關供應商因此受益」。"
+          }
+        }
+      ]
     }
   ]
 }
