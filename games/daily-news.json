@@ -3934,6 +3934,445 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "source": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883677-20270101.htm",
+          "published": "2027-01-01",
+          "en": {
+            "title": "Hong Kong bus and electricity costs rise in January",
+            "paragraphs": [
+              "Hong Kong residents are facing higher daily costs as 2027 begins. On January 1, electricity rates rose by 1.8% at CLP and 7.9% at HK Electric. On Sunday, January 3, three bus operators will raise their fares.",
+              "The average increases are 8.5% for New Lantao Bus, 7.3% for KMB and 9% for Citybus's urban and New Territories network. Citybus's separate airport and North Lantau network is not part of the increase. Individual routes may have different fares.",
+              "In Tung Chung, passengers can still use an existing discount. People who transfer between route 38 and the MTR within 90 minutes using the same adult Octopus can save HK$1 on eligible journeys. Conditions apply, so commuters should check their own route and travel costs."
+            ],
+            "vocabulary": [
+              [
+                "resident",
+                "n.",
+                "居民",
+                "Many residents take the bus to work."
+              ],
+              [
+                "daily costs",
+                "n. phr.",
+                "日常開支",
+                "My daily costs include food and transport."
+              ],
+              [
+                "electricity rate",
+                "n. phr.",
+                "電費收費率",
+                "The electricity rate increased this month."
+              ],
+              [
+                "operator",
+                "n.",
+                "營辦商",
+                "The bus operator published its new timetable."
+              ],
+              [
+                "fare",
+                "n.",
+                "車費",
+                "How much is the bus fare?"
+              ],
+              [
+                "on average",
+                "adv. phr.",
+                "平均而言",
+                "On average, I spend twenty dollars a day on transport."
+              ],
+              [
+                "network",
+                "n.",
+                "網絡；路線網",
+                "The railway network connects many districts."
+              ],
+              [
+                "eligible",
+                "adj.",
+                "符合資格嘅",
+                "Check whether your journey is eligible for the discount."
+              ],
+              [
+                "commuter",
+                "n.",
+                "通勤人士",
+                "Commuters often travel early in the morning."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What is the main idea?",
+                "options": [
+                  "Transport and electricity costs are increasing.",
+                  "All public transport is free.",
+                  "Hong Kong is closing its railway."
+                ],
+                "answer": 0,
+                "why": "文章講新年電費同部分巴士車費上升。"
+              },
+              {
+                "q": "When do the bus fare increases start?",
+                "options": [
+                  "January 1",
+                  "January 3",
+                  "January 25"
+                ],
+                "answer": 1,
+                "why": "第三句指出1月3日星期日。"
+              },
+              {
+                "q": "What does 'eligible' mean?",
+                "options": [
+                  "Expensive",
+                  "Always late",
+                  "Meeting the required conditions"
+                ],
+                "answer": 2,
+                "why": "eligible 即符合指定條件。"
+              },
+              {
+                "q": "True or false: Citybus's airport and North Lantau network is included in this increase.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "why": "第二段清楚指出該專營權不在今次加價範圍。"
+              }
+            ],
+            "summary": "1月1日起電費上調，1月3日起嶼巴、九巴及城巴市區／新界專營權加價；城巴機場及北大嶼山專營權不變。符合條件嘅東涌港鐵與38號巴士轉乘已有$1優惠，唔係今次新增。"
+          },
+          "zh": {
+            "title": "香港新年巴士車費及電費上漲",
+            "paragraphs": [
+              "2027年剛開始，香港居民的日常開支便有所增加。1月1日，中華電力的電費上調1.8%，香港電燈的電費上調7.9%。三家巴士營運商將於1月3日星期日調整票價。",
+              "新大嶼山巴士、九巴及城巴市區和新界巴士網絡的平均加幅分別為8.5%、7.3%和9%。城巴的機場及北大嶼山專營巴士網絡不在此次加價範圍內。不同路線的實際加幅可能有別。",
+              "在東涌，乘客依然可以利用現有的轉乘優惠。使用同一張成人八達通，在90分鐘內轉乘38號巴士和港鐵，符合條件的車程可節省1港元。優惠設有使用條件，通勤人士應留意自己所乘路線的收費。"
+            ],
+            "vocabulary": [
+              [
+                "日常開支",
+                "rì cháng kāi zhī",
+                "平時使費",
+                "我需要控制每月的日常開支。"
+              ],
+              [
+                "上調",
+                "shàng tiáo",
+                "調高",
+                "電費將於下個月上調。"
+              ],
+              [
+                "營運商",
+                "yíng yùn shāng",
+                "營辦商",
+                "巴士營運商已公布新票價。"
+              ],
+              [
+                "票價",
+                "piào jià",
+                "車費；票價",
+                "這條路線的票價是多少？"
+              ],
+              [
+                "平均加幅",
+                "píng jūn jiā fú",
+                "平均加價幅度",
+                "各條路線的平均加幅不同。"
+              ],
+              [
+                "範圍",
+                "fàn wéi",
+                "範圍",
+                "這個地區不在服務範圍內。"
+              ],
+              [
+                "轉乘",
+                "zhuǎn chéng",
+                "轉車",
+                "乘客可以在東涌站轉乘巴士。"
+              ],
+              [
+                "符合條件",
+                "fú hé tiáo jiàn",
+                "合資格",
+                "符合條件的乘客可以獲得優惠。"
+              ],
+              [
+                "節省",
+                "jié shěng",
+                "慳；節省",
+                "乘坐公共交通工具可以節省開支。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "文章主要介紹甚麼？",
+                "options": [
+                  "公共交通及電費上漲",
+                  "港鐵全面免費",
+                  "新的機場啟用"
+                ],
+                "answer": 0,
+                "why": "首段交代新年生活開支上升。"
+              },
+              {
+                "q": "巴士何時開始調整票價？",
+                "options": [
+                  "1月1日",
+                  "1月3日",
+                  "1月25日"
+                ],
+                "answer": 1,
+                "why": "首段指1月3日星期日。"
+              },
+              {
+                "q": "「節省」的意思是甚麼？",
+                "options": [
+                  "增加支出",
+                  "取消車程",
+                  "減少支出"
+                ],
+                "answer": 2,
+                "why": "節省即減少不必要的花費。"
+              },
+              {
+                "q": "判斷：城巴機場及北大嶼山專營巴士網絡屬於此次加價範圍。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 1,
+                "why": "第二段明確指出不在加價範圍。"
+              }
+            ],
+            "summary": "廣東話「搭車貴咗，轉車有得慳」→ 普通話「乘車費用上漲，但符合條件的轉乘車程仍可享受優惠。」"
+          }
+        },
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
+          "published": "2027-01-01",
+          "en": {
+            "title": "BYD's overseas sales grow while total sales stay flat",
+            "paragraphs": [
+              "BYD's latest figures show how different markets can move in opposite directions. The Chinese carmaker sold about 4.6 million new energy vehicles in 2026, nearly unchanged from 2025. This was its slowest annual sales growth in six years.",
+              "December was stronger: BYD sold 483,860 vehicles, an increase of 15.1% compared with December 2025. Its overseas shipments of passenger vehicles and pickup trucks also grew rapidly over the whole year, reaching more than 1.8 million, up 76.5%.",
+              "However, tougher competition at home and abroad makes further expansion difficult. BYD intends to begin manufacturing cars in Hungary in 2027. The numbers illustrate a useful lesson: even if sales rise quickly in one market, a company's total sales may not increase much."
+            ],
+            "vocabulary": [
+              [
+                "figure",
+                "n.",
+                "數字；數據",
+                "The latest figures show higher sales."
+              ],
+              [
+                "carmaker",
+                "n.",
+                "汽車製造商",
+                "The carmaker opened a new factory."
+              ],
+              [
+                "unchanged",
+                "adj.",
+                "冇變；維持不變",
+                "The price remained unchanged."
+              ],
+              [
+                "annual",
+                "adj.",
+                "每年嘅；全年嘅",
+                "The company published its annual report."
+              ],
+              [
+                "shipment",
+                "n.",
+                "付運量；出貨",
+                "The shipment arrived on Monday."
+              ],
+              [
+                "rapidly",
+                "adv.",
+                "迅速地",
+                "Sales grew rapidly last month."
+              ],
+              [
+                "competition",
+                "n.",
+                "競爭",
+                "There is strong competition between shops."
+              ],
+              [
+                "expansion",
+                "n.",
+                "擴張",
+                "The company is planning an overseas expansion."
+              ],
+              [
+                "manufacture",
+                "v.",
+                "製造",
+                "This factory manufactures electric cars."
+              ]
+            ],
+            "questions": [
+              {
+                "q": "What happened to BYD's total vehicle sales in 2026?",
+                "options": [
+                  "They fell by half.",
+                  "They were almost the same as in 2025.",
+                  "They doubled."
+                ],
+                "answer": 1,
+                "why": "全年約460萬輛，與2025年幾乎持平。"
+              },
+              {
+                "q": "How much did BYD's December vehicle sales grow from December 2025?",
+                "options": [
+                  "76.5%",
+                  "7.3%",
+                  "15.1%"
+                ],
+                "answer": 2,
+                "why": "第二段指出12月按年增長15.1%。"
+              },
+              {
+                "q": "What does 'expansion' mean here?",
+                "options": [
+                  "Growing a business into new areas",
+                  "Closing every factory",
+                  "Reducing the number of customers"
+                ],
+                "answer": 0,
+                "why": "expansion 指擴展業務或市場。"
+              },
+              {
+                "q": "True or false: BYD's overseas shipments of passenger vehicles and pickup trucks grew by 76.5% in 2026.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0,
+                "why": "第二段指出相關海外出貨按年增加76.5%。"
+              }
+            ],
+            "summary": "比亞迪2026年全球新能源汽車銷量約460萬輛，幾乎冇增長；海外乘用車及皮卡付運量就升76.5%至逾180萬輛。兩者可以同時發生：海外增長唔代表全球總銷量一定大升。"
+          },
+          "zh": {
+            "title": "比亞迪海外銷量增長，全球總銷量基本持平",
+            "paragraphs": [
+              "比亞迪公布的新數據顯示，不同市場的表現可能存在明顯差異。這家中國汽車製造商在2026年售出約460萬輛新能源汽車，與2025年的銷量基本持平，全年銷量增幅是六年來最低。",
+              "12月的表現較好，銷量達到483,860輛，同比增長15.1%。全年的海外乘用車及皮卡出貨量也迅速增加，超過180萬輛，同比增長76.5%。",
+              "然而，國內外市場競爭日益激烈，企業進一步拓展業務面臨挑戰。比亞迪計劃於2027年在匈牙利開始生產汽車。這些數據說明，即使某個市場的銷量快速增加，企業的全球總銷量也不一定顯著增長。"
+            ],
+            "vocabulary": [
+              [
+                "數據",
+                "shù jù",
+                "數據",
+                "這些數據反映了市場的變化。"
+              ],
+              [
+                "差異",
+                "chā yì",
+                "差別",
+                "不同地區的收入存在差異。"
+              ],
+              [
+                "製造商",
+                "zhì zào shāng",
+                "生產商",
+                "這家製造商生產新能源汽車。"
+              ],
+              [
+                "持平",
+                "chí píng",
+                "維持相若水平",
+                "今年的銷量與去年持平。"
+              ],
+              [
+                "同比",
+                "tóng bǐ",
+                "按年；與去年同期比較",
+                "上個月的銷量同比增長百分之五。"
+              ],
+              [
+                "出貨量",
+                "chū huò liàng",
+                "付運量；出貨量",
+                "工廠的出貨量有所增加。"
+              ],
+              [
+                "激烈",
+                "jī liè",
+                "激烈",
+                "市場競爭十分激烈。"
+              ],
+              [
+                "拓展",
+                "tuò zhǎn",
+                "擴展",
+                "企業希望拓展海外市場。"
+              ],
+              [
+                "面臨",
+                "miàn lín",
+                "面對",
+                "這家企業面臨新的挑戰。"
+              ]
+            ],
+            "questions": [
+              {
+                "q": "比亞迪2026年全球總銷量的表現如何？",
+                "options": [
+                  "接近減半",
+                  "與2025年基本持平",
+                  "增加一倍"
+                ],
+                "answer": 1,
+                "why": "首段表示2026年與2025年基本持平。"
+              },
+              {
+                "q": "12月銷量同比增加多少？",
+                "options": [
+                  "76.5%",
+                  "7.3%",
+                  "15.1%"
+                ],
+                "answer": 2,
+                "why": "第二段指出12月同比增長15.1%。"
+              },
+              {
+                "q": "「拓展業務」是甚麼意思？",
+                "options": [
+                  "擴大業務範圍",
+                  "關閉所有工廠",
+                  "停止營運"
+                ],
+                "answer": 0,
+                "why": "拓展即開拓、擴大。"
+              },
+              {
+                "q": "判斷：2026年海外乘用車及皮卡出貨量同比增長76.5%。",
+                "options": [
+                  "正確",
+                  "錯誤"
+                ],
+                "answer": 0,
+                "why": "第二段明確指出海外相關出貨增幅為76.5%。"
+              }
+            ],
+            "summary": "廣東話「海外賣多咗，但總數差唔多」→ 普通話「海外銷量顯著增長，但全球總銷量基本持平。」"
+          }
+        }
+      ]
     }
   ]
 }
